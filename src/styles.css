@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #165b59;
+  --color-brand-dark: #104743;
+  --color-mint: #70cba8;
+  --color-ink: #172e2c;
+  --color-muted: #526663;
+  --color-canvas: #f7faf8;
+  --color-sage: #e7f3ed;
+  --color-line: #dbe6df;
+  --font-sans: Poppins, Arial, sans-serif;
+  --font-script: Caveat, "Segoe Print", cursive;
+  --shadow-soft: 0 12px 45px rgba(24, 58, 49, 0.07);
+}
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Caveat;
+  src: url("/fonts/Caveat-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+  body {
+    margin: 0;
+    min-width: 320px;
+    color: var(--color-ink);
+    background: white;
+    font-family: var(--font-sans);
+    font-synthesis: none;
+  }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid #248d75;
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: #bcebd7;
+    color: #104743;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

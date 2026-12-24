@@ -1,0 +1,2291 @@
+[
+  {
+    "id": "frontend",
+    "name": "Frontend Developer",
+    "category": "Development",
+    "icon": "code",
+    "level": "Beginner friendly",
+    "color": "#ddecf4",
+    "description": "Build responsive, accessible web experiences people love to use.",
+    "outcome": "Create and deploy a fully functional React application.",
+    "modules": [
+      {
+        "id": "web",
+        "name": "Web foundations",
+        "hours": 8,
+        "description": "Understand how browsers, HTTP, URLs and the web work.",
+        "objective": "Explain a browser request and inspect a page with developer tools.",
+        "exercise": "Inspect a webpage using DevTools and document its network requests.",
+        "resource": "MDN: Getting started with the web",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started"
+      },
+      {
+        "id": "html-css",
+        "name": "HTML & CSS",
+        "hours": 20,
+        "description": "Build semantic pages and responsive layouts with Flexbox and Grid.",
+        "objective": "Create responsive, readable, semantic layouts without layout libraries.",
+        "exercise": "Build a responsive profile page with an accessible navigation menu.",
+        "resource": "MDN: Learn web development",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "id": "javascript",
+        "name": "JavaScript fundamentals",
+        "hours": 28,
+        "description": "Learn variables, arrays, functions, DOM events and asynchronous programming.",
+        "objective": "Write JavaScript to handle input, update the DOM and fetch JSON.",
+        "exercise": "Create a searchable task tracker with filters and persistent data.",
+        "resource": "JavaScript.info",
+        "url": "https://javascript.info/"
+      },
+      {
+        "id": "git",
+        "name": "Git & GitHub",
+        "hours": 8,
+        "description": "Version your code and collaborate using branches and pull requests.",
+        "objective": "Create commits, branches and resolve a simple merge conflict.",
+        "exercise": "Publish a repository and open a pull request for a feature branch.",
+        "resource": "Git reference and documentation",
+        "url": "https://git-scm.com/docs"
+      },
+      {
+        "id": "react",
+        "name": "React & JavaScript",
+        "hours": 30,
+        "description": "Compose components, manage state, and build accessible multi-page applications.",
+        "objective": "Build reusable React components with props, state and hooks.",
+        "exercise": "Create a multi-page book finder with a favorites list.",
+        "resource": "React: Learn",
+        "url": "https://react.dev/learn"
+      },
+      {
+        "id": "apis",
+        "name": "API integration",
+        "hours": 12,
+        "description": "Connect your frontend to REST APIs and handle asynchronous data.",
+        "objective": "Handle fetching, loading, empty and error states.",
+        "exercise": "Integrate a public API and present a responsive results grid.",
+        "resource": "MDN: Fetch API",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"
+      },
+      {
+        "id": "accessibility",
+        "name": "Testing & accessibility",
+        "hours": 14,
+        "description": "Design inclusive interfaces and test common user journeys.",
+        "objective": "Check keyboard navigation, semantic labels and critical interactions.",
+        "exercise": "Audit your project and fix focus, contrast and form labeling issues.",
+        "resource": "W3C: Accessibility fundamentals",
+        "url": "https://www.w3.org/WAI/fundamentals/"
+      },
+      {
+        "id": "deploy",
+        "name": "Deployment & capstone",
+        "hours": 16,
+        "description": "Polish your project, document your code and deploy it.",
+        "objective": "Publish a tested, responsive application and explain its design decisions.",
+        "exercise": "Deploy your final project and create a clear README.",
+        "resource": "Vite: Static site deployment",
+        "url": "https://vite.dev/guide/static-deploy.html"
+      }
+    ],
+    "projects": [
+      {
+        "id": "job-tracker",
+        "name": "Job application tracker",
+        "description": "Design a dashboard to track job applications, statuses and deadlines.",
+        "criteria": [
+          "Search, filter and update applications",
+          "Responsive design and useful empty states",
+          "Persist application records"
+        ],
+        "difficulty": "Intermediate"
+      },
+      {
+        "id": "resource-finder",
+        "name": "Learning resource finder",
+        "description": "Build an API-powered discovery interface with bookmarks.",
+        "criteria": [
+          "Fetch and display a real data source",
+          "Handle failed and loading requests",
+          "Save favorites and support keyboard navigation"
+        ],
+        "difficulty": "Beginner"
+      }
+    ]
+  },
+  {
+    "id": "backend",
+    "name": "Backend Developer",
+    "category": "Development",
+    "icon": "server",
+    "level": "Beginner friendly",
+    "color": "#ddecf4",
+    "description": "Design reliable APIs, server logic, databases and secure applications.",
+    "outcome": "Build a documented, secure REST API with a database.",
+    "modules": [
+      {
+        "id": "programming",
+        "name": "Programming foundations",
+        "hours": 14,
+        "description": "Practice functions, data structures and asynchronous logic.",
+        "objective": "Write reusable functions and reason about common data structures.",
+        "exercise": "Implement and test a small inventory utility.",
+        "resource": "Node.js: Learn",
+        "url": "https://nodejs.org/en/learn"
+      },
+      {
+        "id": "http",
+        "name": "HTTP & REST",
+        "hours": 10,
+        "description": "Understand requests, responses, methods and status codes.",
+        "objective": "Design predictable REST endpoints and use appropriate status codes.",
+        "exercise": "Plan CRUD endpoints for a library system.",
+        "resource": "MDN: HTTP",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+      },
+      {
+        "id": "node",
+        "name": "Node.js & Express",
+        "hours": 25,
+        "description": "Build asynchronous request handlers, middleware and routes.",
+        "objective": "Create an Express server with route validation and error handling.",
+        "exercise": "Create a task API with filtering and meaningful error responses.",
+        "resource": "Express: Getting started",
+        "url": "https://expressjs.com/en/starter/installing.html"
+      },
+      {
+        "id": "database",
+        "name": "MongoDB & data modeling",
+        "hours": 22,
+        "description": "Design documents, indexes and relationships using MongoDB.",
+        "objective": "Create validated data models and efficient queries.",
+        "exercise": "Add persistence and unique constraints to your task API.",
+        "resource": "MongoDB: Documentation",
+        "url": "https://www.mongodb.com/docs/"
+      },
+      {
+        "id": "auth",
+        "name": "Authentication & security",
+        "hours": 20,
+        "description": "Protect user accounts, authorization and private records.",
+        "objective": "Separate authentication from ownership-based authorization.",
+        "exercise": "Add password hashing, session validation and user-specific tasks.",
+        "resource": "OWASP Top 10",
+        "url": "https://owasp.org/www-project-top-ten/"
+      },
+      {
+        "id": "testing",
+        "name": "API testing & debugging",
+        "hours": 13,
+        "description": "Test successful, invalid and unauthorized requests.",
+        "objective": "Write reproducible tests for inputs, responses and permission checks.",
+        "exercise": "Verify that one user cannot access another user's records.",
+        "resource": "Node.js: Test runner",
+        "url": "https://nodejs.org/api/test.html"
+      },
+      {
+        "id": "release",
+        "name": "Deployment & capstone",
+        "hours": 16,
+        "description": "Configure environment variables, logging and release workflows.",
+        "objective": "Deploy a documented API without exposing secrets.",
+        "exercise": "Deploy your API and document its endpoints and setup.",
+        "resource": "Node.js: Production best practices",
+        "url": "https://nodejs.org/en/learn"
+      }
+    ],
+    "projects": [
+      {
+        "id": "task-api",
+        "name": "Team task REST API",
+        "description": "Build an API for tasks with authentication, filters and ownership checks.",
+        "criteria": [
+          "CRUD endpoints with validation",
+          "Private records and hashed passwords",
+          "API documentation and tests"
+        ],
+        "difficulty": "Intermediate"
+      },
+      {
+        "id": "catalog-api",
+        "name": "Resource catalog API",
+        "description": "Create a searchable catalog with categories and pagination.",
+        "criteria": [
+          "MongoDB persistence",
+          "Search and pagination",
+          "Consistent errors"
+        ],
+        "difficulty": "Beginner"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "name": "Data Analyst",
+    "category": "Data",
+    "icon": "chart",
+    "level": "Beginner friendly",
+    "color": "#e0f1e8",
+    "description": "Turn messy data into meaningful insights and actionable visual stories.",
+    "outcome": "Publish a reproducible analysis with a clear decision-focused dashboard.",
+    "modules": [
+      {
+        "id": "spreadsheet",
+        "name": "Spreadsheet foundations",
+        "hours": 14,
+        "description": "Work with formulas, tables, filters and pivot summaries.",
+        "objective": "Summarize a tabular dataset using formulas and pivots.",
+        "exercise": "Create a monthly sales summary with a pivot table.",
+        "resource": "Google Sheets learning center",
+        "url": "https://support.google.com/a/users/answer/9282959"
+      },
+      {
+        "id": "sql",
+        "name": "SQL & databases",
+        "hours": 24,
+        "description": "Filter, join, aggregate and analyze relational data.",
+        "objective": "Write SQL queries that answer business questions.",
+        "exercise": "Answer five questions using joins and group-by queries.",
+        "resource": "SQLBolt interactive lessons",
+        "url": "https://sqlbolt.com/"
+      },
+      {
+        "id": "cleaning",
+        "name": "Data cleaning",
+        "hours": 18,
+        "description": "Handle missing, duplicate and inconsistent values responsibly.",
+        "objective": "Create a documented and reproducible cleaning workflow.",
+        "exercise": "Clean a public dataset and record all transformation decisions.",
+        "resource": "pandas: User guide",
+        "url": "https://pandas.pydata.org/docs/user_guide/"
+      },
+      {
+        "id": "analysis",
+        "name": "Exploratory data analysis",
+        "hours": 20,
+        "description": "Use descriptive statistics and compare patterns without overclaiming.",
+        "objective": "Identify patterns, limitations and meaningful comparisons.",
+        "exercise": "Write a notebook answering three measurable questions.",
+        "resource": "Kaggle: Learn",
+        "url": "https://www.kaggle.com/learn"
+      },
+      {
+        "id": "visualization",
+        "name": "Data visualization",
+        "hours": 18,
+        "description": "Select effective chart types and build a clear dashboard.",
+        "objective": "Choose accessible visualizations tied to business questions.",
+        "exercise": "Build a dashboard with labels, units and useful filters.",
+        "resource": "Microsoft Learn: Power BI",
+        "url": "https://learn.microsoft.com/en-us/power-bi/"
+      },
+      {
+        "id": "story",
+        "name": "Communication & capstone",
+        "hours": 16,
+        "description": "Present insights, recommendations and limitations clearly.",
+        "objective": "Develop a reproducible portfolio analysis and explain decisions.",
+        "exercise": "Publish a case study with sources, methods and charts.",
+        "resource": "Datawrapper Academy",
+        "url": "https://academy.datawrapper.de/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "sales-analysis",
+        "name": "Retail sales performance",
+        "description": "Analyze a public retail dataset and identify meaningful trends.",
+        "criteria": [
+          "Document data source and cleaning",
+          "Reproducible analysis",
+          "Dashboard with readable labels"
+        ],
+        "difficulty": "Intermediate"
+      },
+      {
+        "id": "survey-analysis",
+        "name": "Survey insights report",
+        "description": "Summarize a public survey while explaining limitations.",
+        "criteria": [
+          "Handle missing values",
+          "Visualize patterns accurately",
+          "Concise findings and caveats"
+        ],
+        "difficulty": "Beginner"
+      }
+    ]
+  },
+  {
+    "id": "design",
+    "name": "UI/UX Designer",
+    "category": "Design",
+    "icon": "pen",
+    "level": "Beginner friendly",
+    "color": "#f3e5e9",
+    "description": "Research real needs and design intuitive, inclusive digital experiences.",
+    "outcome": "Build a complete portfolio case study with tested design decisions.",
+    "modules": [
+      {
+        "id": "research",
+        "name": "User research",
+        "hours": 14,
+        "description": "Understand user needs through interviews and observation.",
+        "objective": "Frame useful questions and identify evidence-based user needs.",
+        "exercise": "Create a research plan and summarize a small interview study.",
+        "resource": "Nielsen Norman Group: UX research",
+        "url": "https://www.nngroup.com/topic/user-research/"
+      },
+      {
+        "id": "problem",
+        "name": "Problem definition",
+        "hours": 10,
+        "description": "Translate evidence into goals and user-centered problem statements.",
+        "objective": "Define a focused problem, constraints and success measures.",
+        "exercise": "Write a problem statement and two measurable outcomes.",
+        "resource": "IDEO: Design thinking",
+        "url": "https://designthinking.ideo.com/"
+      },
+      {
+        "id": "architecture",
+        "name": "Information architecture",
+        "hours": 14,
+        "description": "Organize content and map understandable user journeys.",
+        "objective": "Build a sitemap and task-focused journey.",
+        "exercise": "Map a student portal's main task flows and navigation.",
+        "resource": "Nielsen Norman Group: Information architecture",
+        "url": "https://www.nngroup.com/topic/information-architecture/"
+      },
+      {
+        "id": "wireframe",
+        "name": "Wireframes & visual design",
+        "hours": 22,
+        "description": "Create low- and high-fidelity designs with a consistent design system.",
+        "objective": "Use hierarchy, spacing, typography and reusable components.",
+        "exercise": "Design responsive screens for a learning resource finder.",
+        "resource": "Figma: Learn design",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "id": "prototype",
+        "name": "Prototyping & usability",
+        "hours": 22,
+        "description": "Build an interactive prototype and test meaningful tasks.",
+        "objective": "Evaluate a design by observing users complete tasks.",
+        "exercise": "Run a small usability test and revise the prototype.",
+        "resource": "Nielsen Norman Group: Usability testing",
+        "url": "https://www.nngroup.com/topic/usability-testing/"
+      },
+      {
+        "id": "case-study",
+        "name": "Accessibility & case study",
+        "hours": 18,
+        "description": "Document inclusive design choices, iterations and evidence.",
+        "objective": "Present a transparent end-to-end case study.",
+        "exercise": "Publish the design rationale, results and limitations.",
+        "resource": "W3C: Accessibility fundamentals",
+        "url": "https://www.w3.org/WAI/fundamentals/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "learning-ux",
+        "name": "Learning app redesign",
+        "description": "Solve a specific learning-navigation problem with an original design.",
+        "criteria": [
+          "Research and problem statement",
+          "Responsive prototype",
+          "Usability findings and iterations"
+        ],
+        "difficulty": "Intermediate"
+      },
+      {
+        "id": "service-journey",
+        "name": "Local service journey",
+        "description": "Design a clear flow for a real community service.",
+        "criteria": [
+          "User journey and information architecture",
+          "Accessible screens",
+          "Testable prototype"
+        ],
+        "difficulty": "Beginner"
+      }
+    ]
+  },
+  {
+    "id": "fullstack",
+    "name": "Full Stack Developer",
+    "category": "Development",
+    "icon": "code",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Build complete web products from interface to database.",
+    "outcome": "Deliver a responsive MERN application with authenticated persistence.",
+    "modules": [
+      {
+        "id": "web",
+        "name": "Web and JavaScript",
+        "hours": 18,
+        "description": "Learn web and javascript through the linked documentation, then apply it to a practical task.",
+        "objective": "Build a responsive event listing with filtering.",
+        "exercise": "Build a responsive event listing with filtering. Write a short note describing your method, result and one improvement.",
+        "resource": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "id": "react",
+        "name": "React applications",
+        "hours": 24,
+        "description": "Learn react applications through the linked documentation, then apply it to a practical task.",
+        "objective": "Create reusable event cards and a shared registration state.",
+        "exercise": "Create reusable event cards and a shared registration state. Write a short note describing your method, result and one improvement.",
+        "resource": "React Learn",
+        "url": "https://react.dev/learn"
+      },
+      {
+        "id": "api",
+        "name": "Express REST APIs",
+        "hours": 22,
+        "description": "Learn express rest apis through the linked documentation, then apply it to a practical task.",
+        "objective": "Build validated API routes for events and registrations.",
+        "exercise": "Build validated API routes for events and registrations. Write a short note describing your method, result and one improvement.",
+        "resource": "Express documentation",
+        "url": "https://expressjs.com/en/guide/routing.html"
+      },
+      {
+        "id": "database",
+        "name": "MongoDB and security",
+        "hours": 22,
+        "description": "Learn mongodb and security through the linked documentation, then apply it to a practical task.",
+        "objective": "Store registrations by authenticated user and test ownership checks.",
+        "exercise": "Store registrations by authenticated user and test ownership checks. Write a short note describing your method, result and one improvement.",
+        "resource": "MongoDB documentation",
+        "url": "https://www.mongodb.com/docs/"
+      },
+      {
+        "id": "release",
+        "name": "Testing and deployment",
+        "hours": 18,
+        "description": "Learn testing and deployment through the linked documentation, then apply it to a practical task.",
+        "objective": "Write API checks and create an automated build pipeline.",
+        "exercise": "Write API checks and create an automated build pipeline. Write a short note describing your method, result and one improvement.",
+        "resource": "GitHub Actions documentation",
+        "url": "https://docs.github.com/en/actions"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Community event planner",
+        "description": "Build an event directory with an authenticated personal registration list.",
+        "criteria": [
+          "Responsive UI and accessible filters",
+          "Validated API and private registrations",
+          "Deployment instructions and tests"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile App Developer",
+    "category": "Development",
+    "icon": "phone",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Build cross-platform mobile apps for real workflows.",
+    "outcome": "Ship a responsive and accessible mobile app, using React Native or Flutter.",
+    "modules": [
+      {
+        "id": "mobile-ui",
+        "name": "Mobile UI fundamentals",
+        "hours": 12,
+        "description": "Learn mobile ui fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Sketch entry, list and detail screens with accessible touch targets.",
+        "exercise": "Sketch entry, list and detail screens with accessible touch targets. Write a short note describing your method, result and one improvement.",
+        "resource": "Android Developers",
+        "url": "https://developer.android.com/design/ui/mobile"
+      },
+      {
+        "id": "native",
+        "name": "React Native basics",
+        "hours": 22,
+        "description": "Learn react native basics through the linked documentation, then apply it to a practical task.",
+        "objective": "Build a list and editor with React Native components.",
+        "exercise": "Build a list and editor with React Native components. Write a short note describing your method, result and one improvement.",
+        "resource": "React Native documentation",
+        "url": "https://reactnative.dev/docs/getting-started"
+      },
+      {
+        "id": "navigation",
+        "name": "Navigation & state",
+        "hours": 16,
+        "description": "Learn navigation & state through the linked documentation, then apply it to a practical task.",
+        "objective": "Add list, detail and settings screens with route parameters.",
+        "exercise": "Add list, detail and settings screens with route parameters. Write a short note describing your method, result and one improvement.",
+        "resource": "React Navigation documentation",
+        "url": "https://reactnavigation.org/docs/getting-started"
+      },
+      {
+        "id": "offline",
+        "name": "Offline data",
+        "hours": 14,
+        "description": "Learn offline data through the linked documentation, then apply it to a practical task.",
+        "objective": "Save entries locally and restore them after restart.",
+        "exercise": "Save entries locally and restore them after restart. Write a short note describing your method, result and one improvement.",
+        "resource": "Expo SQLite documentation",
+        "url": "https://docs.expo.dev/versions/latest/sdk/sqlite/"
+      },
+      {
+        "id": "quality",
+        "name": "Device testing & release",
+        "hours": 16,
+        "description": "Learn device testing & release through the linked documentation, then apply it to a practical task.",
+        "objective": "Test on a simulator or device and document a release checklist.",
+        "exercise": "Test on a simulator or device and document a release checklist. Write a short note describing your method, result and one improvement.",
+        "resource": "Expo documentation",
+        "url": "https://docs.expo.dev/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Personal expense notebook",
+        "description": "Build a mobile-first spending journal with offline entries.",
+        "criteria": [
+          "Reusable screens and navigation",
+          "Local persistence and error handling",
+          "Accessible input and device testing"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "java",
+    "name": "Java Developer",
+    "category": "Development",
+    "icon": "code",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Build maintainable object-oriented applications and services.",
+    "outcome": "Create a tested Spring-based service with database persistence.",
+    "modules": [
+      {
+        "id": "core",
+        "name": "Java fundamentals",
+        "hours": 24,
+        "description": "Learn java fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Create a console inventory program with classes and collections.",
+        "exercise": "Create a console inventory program with classes and collections. Write a short note describing your method, result and one improvement.",
+        "resource": "Dev.java Learn",
+        "url": "https://dev.java/learn/"
+      },
+      {
+        "id": "oop",
+        "name": "Object-oriented design",
+        "hours": 20,
+        "description": "Learn object-oriented design through the linked documentation, then apply it to a practical task.",
+        "objective": "Model books, members and loans with clear responsibilities.",
+        "exercise": "Model books, members and loans with clear responsibilities. Write a short note describing your method, result and one improvement.",
+        "resource": "Dev.java Learn",
+        "url": "https://dev.java/learn/"
+      },
+      {
+        "id": "testing",
+        "name": "Unit tests",
+        "hours": 14,
+        "description": "Learn unit tests through the linked documentation, then apply it to a practical task.",
+        "objective": "Test loan deadlines and invalid inputs.",
+        "exercise": "Test loan deadlines and invalid inputs. Write a short note describing your method, result and one improvement.",
+        "resource": "JUnit user guide",
+        "url": "https://docs.junit.org/current/user-guide/"
+      },
+      {
+        "id": "spring",
+        "name": "Spring REST",
+        "hours": 26,
+        "description": "Learn spring rest through the linked documentation, then apply it to a practical task.",
+        "objective": "Expose inventory endpoints and validate requests.",
+        "exercise": "Expose inventory endpoints and validate requests. Write a short note describing your method, result and one improvement.",
+        "resource": "Spring Guides",
+        "url": "https://spring.io/guides"
+      },
+      {
+        "id": "sql",
+        "name": "Persistence & SQL",
+        "hours": 18,
+        "description": "Learn persistence & sql through the linked documentation, then apply it to a practical task.",
+        "objective": "Persist entities and enforce unique identifiers.",
+        "exercise": "Persist entities and enforce unique identifiers. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Library inventory API",
+        "description": "Build a book inventory and loan API.",
+        "criteria": [
+          "Validated domain rules",
+          "Persistent relational data",
+          "Unit and API tests"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "name": "Python Developer",
+    "category": "Development",
+    "icon": "code",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Automate tasks and build reliable Python services.",
+    "outcome": "Deliver a documented Python application with tests and an API.",
+    "modules": [
+      {
+        "id": "language",
+        "name": "Python foundations",
+        "hours": 20,
+        "description": "Learn python foundations through the linked documentation, then apply it to a practical task.",
+        "objective": "Write a CLI that reads and filters CSV records.",
+        "exercise": "Write a CLI that reads and filters CSV records. Write a short note describing your method, result and one improvement.",
+        "resource": "Python tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "id": "automation",
+        "name": "Files and automation",
+        "hours": 14,
+        "description": "Learn files and automation through the linked documentation, then apply it to a practical task.",
+        "objective": "Organize sample files into folders based on metadata.",
+        "exercise": "Organize sample files into folders based on metadata. Write a short note describing your method, result and one improvement.",
+        "resource": "Python pathlib",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      {
+        "id": "testing",
+        "name": "Testing & packaging",
+        "hours": 14,
+        "description": "Learn testing & packaging through the linked documentation, then apply it to a practical task.",
+        "objective": "Add tests for malformed inputs and duplicate files.",
+        "exercise": "Add tests for malformed inputs and duplicate files. Write a short note describing your method, result and one improvement.",
+        "resource": "pytest documentation",
+        "url": "https://docs.pytest.org/en/stable/"
+      },
+      {
+        "id": "api",
+        "name": "FastAPI",
+        "hours": 22,
+        "description": "Learn fastapi through the linked documentation, then apply it to a practical task.",
+        "objective": "Create validated search and upload-metadata endpoints.",
+        "exercise": "Create validated search and upload-metadata endpoints. Write a short note describing your method, result and one improvement.",
+        "resource": "FastAPI tutorial",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      },
+      {
+        "id": "database",
+        "name": "SQL persistence",
+        "hours": 18,
+        "description": "Learn sql persistence through the linked documentation, then apply it to a practical task.",
+        "objective": "Persist and query file metadata in a local database.",
+        "exercise": "Persist and query file metadata in a local database. Write a short note describing your method, result and one improvement.",
+        "resource": "SQLAlchemy documentation",
+        "url": "https://docs.sqlalchemy.org/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Document organizer service",
+        "description": "Build an API and CLI that organize uploaded file metadata.",
+        "criteria": [
+          "Clear data model",
+          "Validated ingestion",
+          "Repeatable tests"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "dotnet",
+    "name": ".NET Developer",
+    "category": "Development",
+    "icon": "code",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Create business applications with C# and ASP.NET Core.",
+    "outcome": "Build a secure service with C# and relational data.",
+    "modules": [
+      {
+        "id": "csharp",
+        "name": "C# foundations",
+        "hours": 22,
+        "description": "Learn c# foundations through the linked documentation, then apply it to a practical task.",
+        "objective": "Model equipment and service dates with C# classes.",
+        "exercise": "Model equipment and service dates with C# classes. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn C#",
+        "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+      },
+      {
+        "id": "linq",
+        "name": "Collections and LINQ",
+        "hours": 16,
+        "description": "Learn collections and linq through the linked documentation, then apply it to a practical task.",
+        "objective": "Filter and group maintenance records.",
+        "exercise": "Filter and group maintenance records. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn LINQ",
+        "url": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/"
+      },
+      {
+        "id": "asp",
+        "name": "ASP.NET Core APIs",
+        "hours": 24,
+        "description": "Learn asp.net core apis through the linked documentation, then apply it to a practical task.",
+        "objective": "Add API routes for service requests.",
+        "exercise": "Add API routes for service requests. Write a short note describing your method, result and one improvement.",
+        "resource": "ASP.NET Core documentation",
+        "url": "https://learn.microsoft.com/en-us/aspnet/core/"
+      },
+      {
+        "id": "ef",
+        "name": "Entity Framework Core",
+        "hours": 20,
+        "description": "Learn entity framework core through the linked documentation, then apply it to a practical task.",
+        "objective": "Persist records and apply a schema migration.",
+        "exercise": "Persist records and apply a schema migration. Write a short note describing your method, result and one improvement.",
+        "resource": "EF Core documentation",
+        "url": "https://learn.microsoft.com/en-us/ef/core/"
+      },
+      {
+        "id": "tests",
+        "name": "Testing & publish",
+        "hours": 14,
+        "description": "Learn testing & publish through the linked documentation, then apply it to a practical task.",
+        "objective": "Test service rules and document publishing.",
+        "exercise": "Test service rules and document publishing. Write a short note describing your method, result and one improvement.",
+        "resource": ".NET testing documentation",
+        "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Equipment maintenance API",
+        "description": "Track equipment, service history and maintenance requests.",
+        "criteria": [
+          "C# domain model",
+          "Validated API and persistence",
+          "Automated tests"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "game",
+    "name": "Game Developer",
+    "category": "Development",
+    "icon": "game",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Design and implement original interactive games.",
+    "outcome": "Create a small playable game with original mechanics and assets.",
+    "modules": [
+      {
+        "id": "design",
+        "name": "Game design foundations",
+        "hours": 12,
+        "description": "Learn game design foundations through the linked documentation, then apply it to a practical task.",
+        "objective": "Define an original puzzle loop, win condition and controls.",
+        "exercise": "Define an original puzzle loop, win condition and controls. Write a short note describing your method, result and one improvement.",
+        "resource": "Godot documentation",
+        "url": "https://docs.godotengine.org/en/stable/"
+      },
+      {
+        "id": "engine",
+        "name": "Godot scenes and nodes",
+        "hours": 24,
+        "description": "Learn godot scenes and nodes through the linked documentation, then apply it to a practical task.",
+        "objective": "Create a scene containing an original player controller.",
+        "exercise": "Create a scene containing an original player controller. Write a short note describing your method, result and one improvement.",
+        "resource": "Godot getting started",
+        "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html"
+      },
+      {
+        "id": "input",
+        "name": "Input and movement",
+        "hours": 20,
+        "description": "Learn input and movement through the linked documentation, then apply it to a practical task.",
+        "objective": "Implement controls and collision feedback.",
+        "exercise": "Implement controls and collision feedback. Write a short note describing your method, result and one improvement.",
+        "resource": "Godot step by step",
+        "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html"
+      },
+      {
+        "id": "ui",
+        "name": "Game UI and accessibility",
+        "hours": 16,
+        "description": "Learn game ui and accessibility through the linked documentation, then apply it to a practical task.",
+        "objective": "Add menu, pause and readable objective screens.",
+        "exercise": "Add menu, pause and readable objective screens. Write a short note describing your method, result and one improvement.",
+        "resource": "Godot UI documentation",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/ui/index.html"
+      },
+      {
+        "id": "release",
+        "name": "Playtesting & export",
+        "hours": 14,
+        "description": "Learn playtesting & export through the linked documentation, then apply it to a practical task.",
+        "objective": "Observe playtests and export a small original game.",
+        "exercise": "Observe playtests and export a small original game. Write a short note describing your method, result and one improvement.",
+        "resource": "Godot exporting projects",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/export/index.html"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Original puzzle exploration",
+        "description": "Build a small original puzzle game and record a playtest.",
+        "criteria": [
+          "Responsive controls and feedback",
+          "Original mechanics and assets",
+          "Playtest iteration"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "datascience",
+    "name": "Data Scientist",
+    "category": "Data",
+    "icon": "chart",
+    "level": "Starter roadmap",
+    "color": "#e0f1e8",
+    "description": "Use statistics and experiments to turn data into defensible insights.",
+    "outcome": "Build an evaluated predictive analysis and explain its limitations.",
+    "modules": [
+      {
+        "id": "python",
+        "name": "Python data workflow",
+        "hours": 20,
+        "description": "Learn python data workflow through the linked documentation, then apply it to a practical task.",
+        "objective": "Clean and summarize a tabular public dataset.",
+        "exercise": "Clean and summarize a tabular public dataset. Write a short note describing your method, result and one improvement.",
+        "resource": "pandas documentation",
+        "url": "https://pandas.pydata.org/docs/"
+      },
+      {
+        "id": "statistics",
+        "name": "Statistics and probability",
+        "hours": 22,
+        "description": "Learn statistics and probability through the linked documentation, then apply it to a practical task.",
+        "objective": "Estimate a mean and confidence interval from a sample.",
+        "exercise": "Estimate a mean and confidence interval from a sample. Write a short note describing your method, result and one improvement.",
+        "resource": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      },
+      {
+        "id": "visual",
+        "name": "Exploratory visualization",
+        "hours": 15,
+        "description": "Learn exploratory visualization through the linked documentation, then apply it to a practical task.",
+        "objective": "Plot distributions, outliers and feature relationships.",
+        "exercise": "Plot distributions, outliers and feature relationships. Write a short note describing your method, result and one improvement.",
+        "resource": "Matplotlib tutorials",
+        "url": "https://matplotlib.org/stable/tutorials/index.html"
+      },
+      {
+        "id": "models",
+        "name": "Model evaluation",
+        "hours": 24,
+        "description": "Learn model evaluation through the linked documentation, then apply it to a practical task.",
+        "objective": "Compare a baseline with a regression model on held-out data.",
+        "exercise": "Compare a baseline with a regression model on held-out data. Write a short note describing your method, result and one improvement.",
+        "resource": "scikit-learn documentation",
+        "url": "https://scikit-learn.org/stable/"
+      },
+      {
+        "id": "report",
+        "name": "Reproducible communication",
+        "hours": 12,
+        "description": "Learn reproducible communication through the linked documentation, then apply it to a practical task.",
+        "objective": "Publish a reproducible notebook with methods and limitations.",
+        "exercise": "Publish a reproducible notebook with methods and limitations. Write a short note describing your method, result and one improvement.",
+        "resource": "Jupyter documentation",
+        "url": "https://docs.jupyter.org/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Demand forecasting study",
+        "description": "Analyze a public dataset and compare a baseline against a predictive model.",
+        "criteria": [
+          "Document data provenance",
+          "Holdout evaluation",
+          "Explain uncertainty and limitations"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "dataengineer",
+    "name": "Data Engineer",
+    "category": "Data",
+    "icon": "database",
+    "level": "Starter roadmap",
+    "color": "#e0f1e8",
+    "description": "Design reliable pipelines that move and transform data.",
+    "outcome": "Build a scheduled pipeline with tested transformations.",
+    "modules": [
+      {
+        "id": "sql",
+        "name": "Relational SQL",
+        "hours": 22,
+        "description": "Learn relational sql through the linked documentation, then apply it to a practical task.",
+        "objective": "Design source and reporting tables.",
+        "exercise": "Design source and reporting tables. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL tutorial",
+        "url": "https://www.postgresql.org/docs/current/tutorial.html"
+      },
+      {
+        "id": "python",
+        "name": "Python ingestion",
+        "hours": 18,
+        "description": "Learn python ingestion through the linked documentation, then apply it to a practical task.",
+        "objective": "Ingest CSV data and handle invalid rows.",
+        "exercise": "Ingest CSV data and handle invalid rows. Write a short note describing your method, result and one improvement.",
+        "resource": "Python tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "id": "transform",
+        "name": "Data transformations",
+        "hours": 22,
+        "description": "Learn data transformations through the linked documentation, then apply it to a practical task.",
+        "objective": "Build staged and aggregated models with tests.",
+        "exercise": "Build staged and aggregated models with tests. Write a short note describing your method, result and one improvement.",
+        "resource": "dbt documentation",
+        "url": "https://docs.getdbt.com/"
+      },
+      {
+        "id": "orchestration",
+        "name": "Pipeline orchestration",
+        "hours": 22,
+        "description": "Learn pipeline orchestration through the linked documentation, then apply it to a practical task.",
+        "objective": "Schedule dependent tasks with retries.",
+        "exercise": "Schedule dependent tasks with retries. Write a short note describing your method, result and one improvement.",
+        "resource": "Apache Airflow documentation",
+        "url": "https://airflow.apache.org/docs/"
+      },
+      {
+        "id": "quality",
+        "name": "Quality and reliability",
+        "hours": 16,
+        "description": "Learn quality and reliability through the linked documentation, then apply it to a practical task.",
+        "objective": "Validate schema and row constraints before publishing.",
+        "exercise": "Validate schema and row constraints before publishing. Write a short note describing your method, result and one improvement.",
+        "resource": "Great Expectations documentation",
+        "url": "https://docs.greatexpectations.io/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Public data warehouse pipeline",
+        "description": "Load an openly available dataset and transform it into useful query tables.",
+        "criteria": [
+          "Incremental ingestion",
+          "Validated transformation",
+          "Document failure recovery"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "ml",
+    "name": "Machine Learning Engineer",
+    "category": "Data",
+    "icon": "brain",
+    "level": "Starter roadmap",
+    "color": "#e0f1e8",
+    "description": "Build, validate and serve reproducible machine learning systems.",
+    "outcome": "Deploy a small evaluated model as an inference service.",
+    "modules": [
+      {
+        "id": "data",
+        "name": "Data preprocessing",
+        "hours": 20,
+        "description": "Learn data preprocessing through the linked documentation, then apply it to a practical task.",
+        "objective": "Build preprocessing pipelines for a public dataset.",
+        "exercise": "Build preprocessing pipelines for a public dataset. Write a short note describing your method, result and one improvement.",
+        "resource": "scikit-learn documentation",
+        "url": "https://scikit-learn.org/stable/"
+      },
+      {
+        "id": "model",
+        "name": "Model training",
+        "hours": 24,
+        "description": "Learn model training through the linked documentation, then apply it to a practical task.",
+        "objective": "Compare two classifiers against a baseline.",
+        "exercise": "Compare two classifiers against a baseline. Write a short note describing your method, result and one improvement.",
+        "resource": "scikit-learn tutorials",
+        "url": "https://scikit-learn.org/stable/tutorial/index.html"
+      },
+      {
+        "id": "deep",
+        "name": "Neural network basics",
+        "hours": 24,
+        "description": "Learn neural network basics through the linked documentation, then apply it to a practical task.",
+        "objective": "Train a small neural network on a documented dataset.",
+        "exercise": "Train a small neural network on a documented dataset. Write a short note describing your method, result and one improvement.",
+        "resource": "PyTorch tutorials",
+        "url": "https://docs.pytorch.org/tutorials/"
+      },
+      {
+        "id": "serve",
+        "name": "Inference API",
+        "hours": 18,
+        "description": "Learn inference api through the linked documentation, then apply it to a practical task.",
+        "objective": "Expose prediction and input-validation endpoints.",
+        "exercise": "Expose prediction and input-validation endpoints. Write a short note describing your method, result and one improvement.",
+        "resource": "FastAPI tutorial",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      },
+      {
+        "id": "monitor",
+        "name": "Monitoring and reproducibility",
+        "hours": 16,
+        "description": "Learn monitoring and reproducibility through the linked documentation, then apply it to a practical task.",
+        "objective": "Record model versions, evaluation and data drift indicators.",
+        "exercise": "Record model versions, evaluation and data drift indicators. Write a short note describing your method, result and one improvement.",
+        "resource": "MLflow documentation",
+        "url": "https://mlflow.org/docs/latest/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Predictive model service",
+        "description": "Train, evaluate and serve a classification model.",
+        "criteria": [
+          "Baseline and holdout metrics",
+          "Versioned model and input checks",
+          "Document failure cases"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "name": "AI Application Engineer",
+    "category": "Data",
+    "icon": "brain",
+    "level": "Starter roadmap",
+    "color": "#e0f1e8",
+    "description": "Build useful AI-enabled software with evaluation and responsible safeguards.",
+    "outcome": "Deliver a grounded document assistant with measured quality.",
+    "modules": [
+      {
+        "id": "llm",
+        "name": "Language model fundamentals",
+        "hours": 16,
+        "description": "Learn language model fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Explore tokenization and compare model responses.",
+        "exercise": "Explore tokenization and compare model responses. Write a short note describing your method, result and one improvement.",
+        "resource": "Hugging Face LLM Course",
+        "url": "https://huggingface.co/learn/llm-course"
+      },
+      {
+        "id": "prompt",
+        "name": "Prompt design & evaluation",
+        "hours": 18,
+        "description": "Learn prompt design & evaluation through the linked documentation, then apply it to a practical task.",
+        "objective": "Design prompts and evaluate a fixed set of tasks.",
+        "exercise": "Design prompts and evaluate a fixed set of tasks. Write a short note describing your method, result and one improvement.",
+        "resource": "OpenAI Cookbook",
+        "url": "https://cookbook.openai.com/"
+      },
+      {
+        "id": "retrieval",
+        "name": "Retrieval and embeddings",
+        "hours": 24,
+        "description": "Learn retrieval and embeddings through the linked documentation, then apply it to a practical task.",
+        "objective": "Index a small document set with relevant retrieval results.",
+        "exercise": "Index a small document set with relevant retrieval results. Write a short note describing your method, result and one improvement.",
+        "resource": "Sentence Transformers documentation",
+        "url": "https://www.sbert.net/"
+      },
+      {
+        "id": "integration",
+        "name": "Application integration",
+        "hours": 20,
+        "description": "Learn application integration through the linked documentation, then apply it to a practical task.",
+        "objective": "Create an interface with loading, errors and source references.",
+        "exercise": "Create an interface with loading, errors and source references. Write a short note describing your method, result and one improvement.",
+        "resource": "FastAPI tutorial",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      },
+      {
+        "id": "responsible",
+        "name": "Responsible AI and quality",
+        "hours": 16,
+        "description": "Learn responsible ai and quality through the linked documentation, then apply it to a practical task.",
+        "objective": "Measure errors, document privacy boundaries and test misuse cases.",
+        "exercise": "Measure errors, document privacy boundaries and test misuse cases. Write a short note describing your method, result and one improvement.",
+        "resource": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Document question assistant",
+        "description": "Create a document assistant that links answers to supplied sources.",
+        "criteria": [
+          "Source-grounded answers",
+          "Evaluation against representative questions",
+          "Privacy and fallback design"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "bi",
+    "name": "Business Intelligence Developer",
+    "category": "Data",
+    "icon": "chart",
+    "level": "Starter roadmap",
+    "color": "#e0f1e8",
+    "description": "Create useful business metrics and interactive dashboards.",
+    "outcome": "Build a documented BI report with trustworthy calculations.",
+    "modules": [
+      {
+        "id": "data",
+        "name": "Business metrics",
+        "hours": 12,
+        "description": "Learn business metrics through the linked documentation, then apply it to a practical task.",
+        "objective": "Write metric definitions and reporting questions.",
+        "exercise": "Write metric definitions and reporting questions. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn Power BI",
+        "url": "https://learn.microsoft.com/en-us/power-bi/"
+      },
+      {
+        "id": "sql",
+        "name": "SQL queries",
+        "hours": 20,
+        "description": "Learn sql queries through the linked documentation, then apply it to a practical task.",
+        "objective": "Create grouped and filtered KPI queries.",
+        "exercise": "Create grouped and filtered KPI queries. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL tutorial",
+        "url": "https://www.postgresql.org/docs/current/tutorial.html"
+      },
+      {
+        "id": "model",
+        "name": "Dimensional data models",
+        "hours": 18,
+        "description": "Learn dimensional data models through the linked documentation, then apply it to a practical task.",
+        "objective": "Design a simple star schema.",
+        "exercise": "Design a simple star schema. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn Power BI",
+        "url": "https://learn.microsoft.com/en-us/power-bi/"
+      },
+      {
+        "id": "reports",
+        "name": "Report design and measures",
+        "hours": 24,
+        "description": "Learn report design and measures through the linked documentation, then apply it to a practical task.",
+        "objective": "Build a filterable KPI report with clear labels.",
+        "exercise": "Build a filterable KPI report with clear labels. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn DAX",
+        "url": "https://learn.microsoft.com/en-us/dax/"
+      },
+      {
+        "id": "quality",
+        "name": "Data quality and sharing",
+        "hours": 14,
+        "description": "Learn data quality and sharing through the linked documentation, then apply it to a practical task.",
+        "objective": "Check totals and document assumptions and access.",
+        "exercise": "Check totals and document assumptions and access. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn Power BI",
+        "url": "https://learn.microsoft.com/en-us/power-bi/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Operational KPI dashboard",
+        "description": "Design a dashboard for a public operations dataset.",
+        "criteria": [
+          "Defined business metrics",
+          "Documented data model",
+          "Usability checks"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "icon": "cloud",
+    "level": "Starter roadmap",
+    "color": "#e4e7f7",
+    "description": "Design and operate reliable cloud environments.",
+    "outcome": "Deploy a small service with least-privilege access and monitoring.",
+    "modules": [
+      {
+        "id": "linux",
+        "name": "Linux and networking",
+        "hours": 18,
+        "description": "Learn linux and networking through the linked documentation, then apply it to a practical task.",
+        "objective": "Use a local VM to configure a simple web service.",
+        "exercise": "Use a local VM to configure a simple web service. Write a short note describing your method, result and one improvement.",
+        "resource": "Ubuntu server documentation",
+        "url": "https://documentation.ubuntu.com/server/"
+      },
+      {
+        "id": "fundamentals",
+        "name": "Cloud foundations",
+        "hours": 22,
+        "description": "Learn cloud foundations through the linked documentation, then apply it to a practical task.",
+        "objective": "Diagram compute, storage and network requirements.",
+        "exercise": "Diagram compute, storage and network requirements. Write a short note describing your method, result and one improvement.",
+        "resource": "AWS Skill Builder",
+        "url": "https://skillbuilder.aws/"
+      },
+      {
+        "id": "identity",
+        "name": "Identity and permissions",
+        "hours": 18,
+        "description": "Learn identity and permissions through the linked documentation, then apply it to a practical task.",
+        "objective": "Design a limited-access role for a test app.",
+        "exercise": "Design a limited-access role for a test app. Write a short note describing your method, result and one improvement.",
+        "resource": "AWS IAM documentation",
+        "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html"
+      },
+      {
+        "id": "deploy",
+        "name": "Infrastructure as code",
+        "hours": 24,
+        "description": "Learn infrastructure as code through the linked documentation, then apply it to a practical task.",
+        "objective": "Declare a small sandbox environment and plan changes.",
+        "exercise": "Declare a small sandbox environment and plan changes. Write a short note describing your method, result and one improvement.",
+        "resource": "Terraform documentation",
+        "url": "https://developer.hashicorp.com/terraform/docs"
+      },
+      {
+        "id": "operations",
+        "name": "Monitoring and costs",
+        "hours": 16,
+        "description": "Learn monitoring and costs through the linked documentation, then apply it to a practical task.",
+        "objective": "Define alarms, review estimated costs and create a cleanup plan.",
+        "exercise": "Define alarms, review estimated costs and create a cleanup plan. Write a short note describing your method, result and one improvement.",
+        "resource": "AWS Well-Architected",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Cloud application environment",
+        "description": "Deploy a sample web service using a controlled test account.",
+        "criteria": [
+          "Network and identity configuration",
+          "Logging and cost controls",
+          "Deployment runbook"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "devops",
+    "name": "DevOps Engineer",
+    "category": "Cloud & Infrastructure",
+    "icon": "terminal",
+    "level": "Starter roadmap",
+    "color": "#e4e7f7",
+    "description": "Automate software delivery and improve deployment reliability.",
+    "outcome": "Build a reproducible CI/CD pipeline with containerized services.",
+    "modules": [
+      {
+        "id": "linux",
+        "name": "Linux, shell and Git",
+        "hours": 18,
+        "description": "Learn linux, shell and git through the linked documentation, then apply it to a practical task.",
+        "objective": "Script repeatable build commands and version them.",
+        "exercise": "Script repeatable build commands and version them. Write a short note describing your method, result and one improvement.",
+        "resource": "Git documentation",
+        "url": "https://git-scm.com/docs"
+      },
+      {
+        "id": "containers",
+        "name": "Docker",
+        "hours": 22,
+        "description": "Learn docker through the linked documentation, then apply it to a practical task.",
+        "objective": "Containerize an app with a non-sensitive environment configuration.",
+        "exercise": "Containerize an app with a non-sensitive environment configuration. Write a short note describing your method, result and one improvement.",
+        "resource": "Docker documentation",
+        "url": "https://docs.docker.com/"
+      },
+      {
+        "id": "ci",
+        "name": "CI pipelines",
+        "hours": 20,
+        "description": "Learn ci pipelines through the linked documentation, then apply it to a practical task.",
+        "objective": "Run tests on pull requests and build an artifact.",
+        "exercise": "Run tests on pull requests and build an artifact. Write a short note describing your method, result and one improvement.",
+        "resource": "GitHub Actions documentation",
+        "url": "https://docs.github.com/en/actions"
+      },
+      {
+        "id": "kubernetes",
+        "name": "Kubernetes basics",
+        "hours": 24,
+        "description": "Learn kubernetes basics through the linked documentation, then apply it to a practical task.",
+        "objective": "Deploy a sample app to a local test cluster.",
+        "exercise": "Deploy a sample app to a local test cluster. Write a short note describing your method, result and one improvement.",
+        "resource": "Kubernetes documentation",
+        "url": "https://kubernetes.io/docs/"
+      },
+      {
+        "id": "release",
+        "name": "Observability and rollback",
+        "hours": 18,
+        "description": "Learn observability and rollback through the linked documentation, then apply it to a practical task.",
+        "objective": "Add basic telemetry and document rollback steps.",
+        "exercise": "Add basic telemetry and document rollback steps. Write a short note describing your method, result and one improvement.",
+        "resource": "OpenTelemetry documentation",
+        "url": "https://opentelemetry.io/docs/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Containerized delivery pipeline",
+        "description": "Automate test, build and staging deployment of a sample app.",
+        "criteria": [
+          "CI tests",
+          "Reproducible container",
+          "Document rollback"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "sre",
+    "name": "Site Reliability Engineer",
+    "category": "Cloud & Infrastructure",
+    "icon": "activity",
+    "level": "Starter roadmap",
+    "color": "#e4e7f7",
+    "description": "Improve reliability through measurement and automation.",
+    "outcome": "Design a reliability plan and simulate a service incident.",
+    "modules": [
+      {
+        "id": "foundations",
+        "name": "Reliability principles",
+        "hours": 14,
+        "description": "Learn reliability principles through the linked documentation, then apply it to a practical task.",
+        "objective": "Define service-level indicators and objectives.",
+        "exercise": "Define service-level indicators and objectives. Write a short note describing your method, result and one improvement.",
+        "resource": "Google SRE book",
+        "url": "https://sre.google/books/"
+      },
+      {
+        "id": "monitoring",
+        "name": "Metrics and telemetry",
+        "hours": 20,
+        "description": "Learn metrics and telemetry through the linked documentation, then apply it to a practical task.",
+        "objective": "Instrument a sample service and plot error rates.",
+        "exercise": "Instrument a sample service and plot error rates. Write a short note describing your method, result and one improvement.",
+        "resource": "Prometheus documentation",
+        "url": "https://prometheus.io/docs/"
+      },
+      {
+        "id": "incident",
+        "name": "Incident response",
+        "hours": 18,
+        "description": "Learn incident response through the linked documentation, then apply it to a practical task.",
+        "objective": "Run a safe tabletop incident exercise.",
+        "exercise": "Run a safe tabletop incident exercise. Write a short note describing your method, result and one improvement.",
+        "resource": "Google SRE workbook",
+        "url": "https://sre.google/workbook/table-of-contents/"
+      },
+      {
+        "id": "capacity",
+        "name": "Capacity and load",
+        "hours": 18,
+        "description": "Learn capacity and load through the linked documentation, then apply it to a practical task.",
+        "objective": "Run a bounded load test on your local application.",
+        "exercise": "Run a bounded load test on your local application. Write a short note describing your method, result and one improvement.",
+        "resource": "Grafana k6 documentation",
+        "url": "https://grafana.com/docs/k6/"
+      },
+      {
+        "id": "automation",
+        "name": "Automation and resilience",
+        "hours": 20,
+        "description": "Learn automation and resilience through the linked documentation, then apply it to a practical task.",
+        "objective": "Add health probes and practice restoring a test service.",
+        "exercise": "Add health probes and practice restoring a test service. Write a short note describing your method, result and one improvement.",
+        "resource": "Kubernetes documentation",
+        "url": "https://kubernetes.io/docs/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Service reliability exercise",
+        "description": "Instrument a local service, define SLOs and investigate an induced test failure.",
+        "criteria": [
+          "SLO and meaningful metrics",
+          "Incident timeline and mitigation",
+          "Blameless review"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "cyber",
+    "name": "Cybersecurity Analyst",
+    "category": "Security",
+    "icon": "shield",
+    "level": "Starter roadmap",
+    "color": "#f5e8de",
+    "description": "Identify risks and monitor systems using defensive security methods.",
+    "outcome": "Create a defensive analysis report using authorized test data.",
+    "modules": [
+      {
+        "id": "network",
+        "name": "Networking and operating systems",
+        "hours": 20,
+        "description": "Learn networking and operating systems through the linked documentation, then apply it to a practical task.",
+        "objective": "Document a small local network and identify normal services.",
+        "exercise": "Document a small local network and identify normal services. Write a short note describing your method, result and one improvement.",
+        "resource": "Cisco Skills for All",
+        "url": "https://skillsforall.com/"
+      },
+      {
+        "id": "risk",
+        "name": "Security and risk fundamentals",
+        "hours": 18,
+        "description": "Learn security and risk fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Create an asset and security risk register for a fictional organization.",
+        "exercise": "Create an asset and security risk register for a fictional organization. Write a short note describing your method, result and one improvement.",
+        "resource": "NIST Cybersecurity Framework",
+        "url": "https://www.nist.gov/cyberframework"
+      },
+      {
+        "id": "web",
+        "name": "Secure web fundamentals",
+        "hours": 20,
+        "description": "Learn secure web fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Review your own test app for common insecure design patterns.",
+        "exercise": "Review your own test app for common insecure design patterns. Write a short note describing your method, result and one improvement.",
+        "resource": "OWASP Top 10",
+        "url": "https://owasp.org/www-project-top-ten/"
+      },
+      {
+        "id": "logs",
+        "name": "Logging and monitoring",
+        "hours": 18,
+        "description": "Learn logging and monitoring through the linked documentation, then apply it to a practical task.",
+        "objective": "Analyze sample security logs and group unusual events.",
+        "exercise": "Analyze sample security logs and group unusual events. Write a short note describing your method, result and one improvement.",
+        "resource": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/"
+      },
+      {
+        "id": "response",
+        "name": "Incident preparation",
+        "hours": 20,
+        "description": "Learn incident preparation through the linked documentation, then apply it to a practical task.",
+        "objective": "Create an incident escalation and containment plan for a lab.",
+        "exercise": "Create an incident escalation and containment plan for a lab. Write a short note describing your method, result and one improvement.",
+        "resource": "CISA cybersecurity resources",
+        "url": "https://www.cisa.gov/cybersecurity"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Defensive security review",
+        "description": "Review a deliberately isolated lab application and write a remediation plan.",
+        "criteria": [
+          "Asset inventory and risk findings",
+          "Evidence from authorized lab",
+          "Prioritized remediation"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "qa",
+    "name": "QA Automation Engineer",
+    "category": "Quality & Product",
+    "icon": "check",
+    "level": "Starter roadmap",
+    "color": "#f4ecd8",
+    "description": "Design repeatable checks for reliable software releases.",
+    "outcome": "Create a test suite with clear coverage and reproducible defect reports.",
+    "modules": [
+      {
+        "id": "testdesign",
+        "name": "Test design",
+        "hours": 16,
+        "description": "Learn test design through the linked documentation, then apply it to a practical task.",
+        "objective": "Write positive, negative and boundary test scenarios.",
+        "exercise": "Write positive, negative and boundary test scenarios. Write a short note describing your method, result and one improvement.",
+        "resource": "ISTQB official resources",
+        "url": "https://www.istqb.org/"
+      },
+      {
+        "id": "api",
+        "name": "API testing",
+        "hours": 18,
+        "description": "Learn api testing through the linked documentation, then apply it to a practical task.",
+        "objective": "Test API statuses, schemas and authentication on a local app.",
+        "exercise": "Test API statuses, schemas and authentication on a local app. Write a short note describing your method, result and one improvement.",
+        "resource": "Postman Learning Center",
+        "url": "https://learning.postman.com/"
+      },
+      {
+        "id": "ui",
+        "name": "Browser automation",
+        "hours": 24,
+        "description": "Learn browser automation through the linked documentation, then apply it to a practical task.",
+        "objective": "Automate form submission and keyboard navigation locally.",
+        "exercise": "Automate form submission and keyboard navigation locally. Write a short note describing your method, result and one improvement.",
+        "resource": "Playwright documentation",
+        "url": "https://playwright.dev/docs/intro"
+      },
+      {
+        "id": "ci",
+        "name": "Continuous testing",
+        "hours": 16,
+        "description": "Learn continuous testing through the linked documentation, then apply it to a practical task.",
+        "objective": "Run automated checks during a pull request.",
+        "exercise": "Run automated checks during a pull request. Write a short note describing your method, result and one improvement.",
+        "resource": "GitHub Actions documentation",
+        "url": "https://docs.github.com/en/actions"
+      },
+      {
+        "id": "defects",
+        "name": "Defect reporting",
+        "hours": 12,
+        "description": "Learn defect reporting through the linked documentation, then apply it to a practical task.",
+        "objective": "Write reproducible defect reports with expected and actual behavior.",
+        "exercise": "Write reproducible defect reports with expected and actual behavior. Write a short note describing your method, result and one improvement.",
+        "resource": "Mozilla Bugzilla documentation",
+        "url": "https://bugzilla.readthedocs.io/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Quality suite for a demo app",
+        "description": "Test a local web application with manual and automated cases.",
+        "criteria": [
+          "Traceable scenarios",
+          "Automated UI and API tests",
+          "Clear failure reporting"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "dba",
+    "name": "Database Administrator",
+    "category": "Cloud & Infrastructure",
+    "icon": "database",
+    "level": "Starter roadmap",
+    "color": "#e4e7f7",
+    "description": "Maintain reliable and secure relational databases.",
+    "outcome": "Provision, optimize and safely restore a local database.",
+    "modules": [
+      {
+        "id": "sql",
+        "name": "SQL and schema design",
+        "hours": 22,
+        "description": "Learn sql and schema design through the linked documentation, then apply it to a practical task.",
+        "objective": "Create normalized tables and constraints.",
+        "exercise": "Create normalized tables and constraints. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      },
+      {
+        "id": "admin",
+        "name": "Database configuration",
+        "hours": 18,
+        "description": "Learn database configuration through the linked documentation, then apply it to a practical task.",
+        "objective": "Configure local users and limited permissions.",
+        "exercise": "Configure local users and limited permissions. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      },
+      {
+        "id": "query",
+        "name": "Indexing and query plans",
+        "hours": 20,
+        "description": "Learn indexing and query plans through the linked documentation, then apply it to a practical task.",
+        "objective": "Compare EXPLAIN plans before and after an index.",
+        "exercise": "Compare EXPLAIN plans before and after an index. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      },
+      {
+        "id": "backup",
+        "name": "Backup and restore",
+        "hours": 18,
+        "description": "Learn backup and restore through the linked documentation, then apply it to a practical task.",
+        "objective": "Create and restore a backup in a separate test database.",
+        "exercise": "Create and restore a backup in a separate test database. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      },
+      {
+        "id": "monitor",
+        "name": "Database monitoring",
+        "hours": 16,
+        "description": "Learn database monitoring through the linked documentation, then apply it to a practical task.",
+        "objective": "Inspect query activity and document resource thresholds.",
+        "exercise": "Inspect query activity and document resource thresholds. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Database recovery lab",
+        "description": "Build a local database, tune queries and prove backup restoration.",
+        "criteria": [
+          "Schema and access controls",
+          "Measured query analysis",
+          "Verified restore process"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "network",
+    "name": "Network Engineer",
+    "category": "Cloud & Infrastructure",
+    "icon": "network",
+    "level": "Starter roadmap",
+    "color": "#e4e7f7",
+    "description": "Design and troubleshoot connected systems using labs and simulations.",
+    "outcome": "Plan and validate a small segmented network.",
+    "modules": [
+      {
+        "id": "basics",
+        "name": "Network fundamentals",
+        "hours": 20,
+        "description": "Learn network fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Draw a basic topology and label devices and protocols.",
+        "exercise": "Draw a basic topology and label devices and protocols. Write a short note describing your method, result and one improvement.",
+        "resource": "Cisco Skills for All",
+        "url": "https://skillsforall.com/"
+      },
+      {
+        "id": "address",
+        "name": "IP addressing and subnetting",
+        "hours": 20,
+        "description": "Learn ip addressing and subnetting through the linked documentation, then apply it to a practical task.",
+        "objective": "Create a subnet allocation plan for a small office.",
+        "exercise": "Create a subnet allocation plan for a small office. Write a short note describing your method, result and one improvement.",
+        "resource": "Cisco Learning Network",
+        "url": "https://learningnetwork.cisco.com/"
+      },
+      {
+        "id": "routing",
+        "name": "Routing and switching",
+        "hours": 24,
+        "description": "Learn routing and switching through the linked documentation, then apply it to a practical task.",
+        "objective": "Simulate routes between lab subnets.",
+        "exercise": "Simulate routes between lab subnets. Write a short note describing your method, result and one improvement.",
+        "resource": "Cisco Learning Network",
+        "url": "https://learningnetwork.cisco.com/"
+      },
+      {
+        "id": "security",
+        "name": "Network security basics",
+        "hours": 18,
+        "description": "Learn network security basics through the linked documentation, then apply it to a practical task.",
+        "objective": "Design segmented access controls for a fictional office.",
+        "exercise": "Design segmented access controls for a fictional office. Write a short note describing your method, result and one improvement.",
+        "resource": "CISA cybersecurity resources",
+        "url": "https://www.cisa.gov/cybersecurity"
+      },
+      {
+        "id": "troubleshoot",
+        "name": "Monitoring and troubleshooting",
+        "hours": 18,
+        "description": "Learn monitoring and troubleshooting through the linked documentation, then apply it to a practical task.",
+        "objective": "Inspect your own lab traffic and record a connectivity diagnosis.",
+        "exercise": "Inspect your own lab traffic and record a connectivity diagnosis. Write a short note describing your method, result and one improvement.",
+        "resource": "Wireshark documentation",
+        "url": "https://www.wireshark.org/docs/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Small office network design",
+        "description": "Create a network plan and test connectivity in a simulator.",
+        "criteria": [
+          "IP addressing and routing",
+          "Segmentation and permissions",
+          "Troubleshooting evidence"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "product",
+    "name": "Product Manager",
+    "category": "Quality & Product",
+    "icon": "compass",
+    "level": "Starter roadmap",
+    "color": "#f4ecd8",
+    "description": "Understand users, prioritize problems and measure product outcomes.",
+    "outcome": "Develop an evidence-based product brief and validation plan.",
+    "modules": [
+      {
+        "id": "discovery",
+        "name": "Problem discovery",
+        "hours": 14,
+        "description": "Learn problem discovery through the linked documentation, then apply it to a practical task.",
+        "objective": "Conduct consent-based interviews and synthesize a problem statement.",
+        "exercise": "Conduct consent-based interviews and synthesize a problem statement. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual",
+        "url": "https://www.gov.uk/service-manual"
+      },
+      {
+        "id": "strategy",
+        "name": "Product strategy",
+        "hours": 16,
+        "description": "Learn product strategy through the linked documentation, then apply it to a practical task.",
+        "objective": "Define a clear outcome, scope and constraints.",
+        "exercise": "Define a clear outcome, scope and constraints. Write a short note describing your method, result and one improvement.",
+        "resource": "Atlassian product management resources",
+        "url": "https://www.atlassian.com/agile/product-management"
+      },
+      {
+        "id": "prioritization",
+        "name": "Prioritization",
+        "hours": 16,
+        "description": "Learn prioritization through the linked documentation, then apply it to a practical task.",
+        "objective": "Rank opportunities by value, effort and uncertainty.",
+        "exercise": "Rank opportunities by value, effort and uncertainty. Write a short note describing your method, result and one improvement.",
+        "resource": "Atlassian agile resources",
+        "url": "https://www.atlassian.com/agile"
+      },
+      {
+        "id": "prototype",
+        "name": "Prototype validation",
+        "hours": 16,
+        "description": "Learn prototype validation through the linked documentation, then apply it to a practical task.",
+        "objective": "Test a low-fidelity flow with consenting learners.",
+        "exercise": "Test a low-fidelity flow with consenting learners. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual",
+        "url": "https://www.gov.uk/service-manual"
+      },
+      {
+        "id": "measurement",
+        "name": "Product outcomes",
+        "hours": 16,
+        "description": "Learn product outcomes through the linked documentation, then apply it to a practical task.",
+        "objective": "Define a measurement plan with privacy and ethical boundaries.",
+        "exercise": "Define a measurement plan with privacy and ethical boundaries. Write a short note describing your method, result and one improvement.",
+        "resource": "Google Analytics Help",
+        "url": "https://support.google.com/analytics/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Learning planner product brief",
+        "description": "Research a learner problem and create a prioritized MVP.",
+        "criteria": [
+          "Problem evidence and target learner",
+          "Prioritized backlog with rationale",
+          "Measurement and validation plan"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "name": "Business Analyst",
+    "category": "Quality & Product",
+    "icon": "clipboard",
+    "level": "Starter roadmap",
+    "color": "#f4ecd8",
+    "description": "Translate stakeholder needs into clear process and requirements.",
+    "outcome": "Create a traceable requirements package for a realistic project.",
+    "modules": [
+      {
+        "id": "elicitation",
+        "name": "Requirements elicitation",
+        "hours": 14,
+        "description": "Learn requirements elicitation through the linked documentation, then apply it to a practical task.",
+        "objective": "Prepare interview questions and document requirements.",
+        "exercise": "Prepare interview questions and document requirements. Write a short note describing your method, result and one improvement.",
+        "resource": "IIBA resources",
+        "url": "https://www.iiba.org/"
+      },
+      {
+        "id": "process",
+        "name": "Process mapping",
+        "hours": 16,
+        "description": "Learn process mapping through the linked documentation, then apply it to a practical task.",
+        "objective": "Map a current and proposed service flow.",
+        "exercise": "Map a current and proposed service flow. Write a short note describing your method, result and one improvement.",
+        "resource": "Camunda BPMN resources",
+        "url": "https://camunda.com/bpmn/"
+      },
+      {
+        "id": "analysis",
+        "name": "Data and business rules",
+        "hours": 18,
+        "description": "Learn data and business rules through the linked documentation, then apply it to a practical task.",
+        "objective": "Define business rules and validate sample data.",
+        "exercise": "Define business rules and validate sample data. Write a short note describing your method, result and one improvement.",
+        "resource": "PostgreSQL tutorial",
+        "url": "https://www.postgresql.org/docs/current/tutorial.html"
+      },
+      {
+        "id": "backlog",
+        "name": "User stories and acceptance",
+        "hours": 16,
+        "description": "Learn user stories and acceptance through the linked documentation, then apply it to a practical task.",
+        "objective": "Write prioritized stories with acceptance criteria.",
+        "exercise": "Write prioritized stories with acceptance criteria. Write a short note describing your method, result and one improvement.",
+        "resource": "Atlassian user stories",
+        "url": "https://www.atlassian.com/agile/project-management/user-stories"
+      },
+      {
+        "id": "traceability",
+        "name": "Validation and change",
+        "hours": 14,
+        "description": "Learn validation and change through the linked documentation, then apply it to a practical task.",
+        "objective": "Track requirement changes and map them to test cases.",
+        "exercise": "Track requirement changes and map them to test cases. Write a short note describing your method, result and one improvement.",
+        "resource": "IIBA resources",
+        "url": "https://www.iiba.org/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Appointment workflow analysis",
+        "description": "Analyze a fictional service booking process and propose improvements.",
+        "criteria": [
+          "As-is and to-be flows",
+          "Testable requirements",
+          "Stakeholder validation plan"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "uxresearch",
+    "name": "UX Researcher",
+    "category": "Design",
+    "icon": "pen",
+    "level": "Starter roadmap",
+    "color": "#f3e5e9",
+    "description": "Understand user behavior and evaluate digital experiences.",
+    "outcome": "Plan ethical research and report actionable findings.",
+    "modules": [
+      {
+        "id": "methods",
+        "name": "Research planning",
+        "hours": 16,
+        "description": "Learn research planning through the linked documentation, then apply it to a practical task.",
+        "objective": "Define research questions, participants and method.",
+        "exercise": "Define research questions, participants and method. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual user research",
+        "url": "https://www.gov.uk/service-manual/user-research"
+      },
+      {
+        "id": "interviews",
+        "name": "Interviews and observation",
+        "hours": 16,
+        "description": "Learn interviews and observation through the linked documentation, then apply it to a practical task.",
+        "objective": "Create a neutral interview guide and practice with a consenting person.",
+        "exercise": "Create a neutral interview guide and practice with a consenting person. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual user research",
+        "url": "https://www.gov.uk/service-manual/user-research"
+      },
+      {
+        "id": "usability",
+        "name": "Usability testing",
+        "hours": 18,
+        "description": "Learn usability testing through the linked documentation, then apply it to a practical task.",
+        "objective": "Test realistic tasks without coaching participants.",
+        "exercise": "Test realistic tasks without coaching participants. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual user research",
+        "url": "https://www.gov.uk/service-manual/user-research"
+      },
+      {
+        "id": "synthesis",
+        "name": "Synthesis and evidence",
+        "hours": 16,
+        "description": "Learn synthesis and evidence through the linked documentation, then apply it to a practical task.",
+        "objective": "Organize observations into themes and identify uncertainty.",
+        "exercise": "Organize observations into themes and identify uncertainty. Write a short note describing your method, result and one improvement.",
+        "resource": "Nielsen Norman Group articles",
+        "url": "https://www.nngroup.com/articles/"
+      },
+      {
+        "id": "report",
+        "name": "Research communication",
+        "hours": 14,
+        "description": "Learn research communication through the linked documentation, then apply it to a practical task.",
+        "objective": "Write a concise evidence-based findings report.",
+        "exercise": "Write a concise evidence-based findings report. Write a short note describing your method, result and one improvement.",
+        "resource": "GOV.UK Service Manual",
+        "url": "https://www.gov.uk/service-manual"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Roadmap usability research",
+        "description": "Plan and conduct consenting usability sessions on a prototype.",
+        "criteria": [
+          "Research protocol and consent",
+          "Observed usability findings",
+          "Evidence-based recommendations"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "accessibility",
+    "name": "Web Accessibility Specialist",
+    "category": "Design",
+    "icon": "access",
+    "level": "Starter roadmap",
+    "color": "#f3e5e9",
+    "description": "Evaluate and improve inclusive digital experiences.",
+    "outcome": "Audit a small site and implement prioritized accessible fixes.",
+    "modules": [
+      {
+        "id": "principles",
+        "name": "Accessibility fundamentals",
+        "hours": 14,
+        "description": "Learn accessibility fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Identify potential barriers in a simple page.",
+        "exercise": "Identify potential barriers in a simple page. Write a short note describing your method, result and one improvement.",
+        "resource": "W3C WAI fundamentals",
+        "url": "https://www.w3.org/WAI/fundamentals/"
+      },
+      {
+        "id": "semantics",
+        "name": "Semantic HTML and forms",
+        "hours": 18,
+        "description": "Learn semantic html and forms through the linked documentation, then apply it to a practical task.",
+        "objective": "Build correctly labeled forms and meaningful regions.",
+        "exercise": "Build correctly labeled forms and meaningful regions. Write a short note describing your method, result and one improvement.",
+        "resource": "MDN Accessibility",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility"
+      },
+      {
+        "id": "keyboard",
+        "name": "Keyboard and focus",
+        "hours": 18,
+        "description": "Learn keyboard and focus through the linked documentation, then apply it to a practical task.",
+        "objective": "Test all interactive controls with a keyboard.",
+        "exercise": "Test all interactive controls with a keyboard. Write a short note describing your method, result and one improvement.",
+        "resource": "W3C WAI ARIA Practices",
+        "url": "https://www.w3.org/WAI/ARIA/apg/"
+      },
+      {
+        "id": "visual",
+        "name": "Contrast and motion",
+        "hours": 16,
+        "description": "Learn contrast and motion through the linked documentation, then apply it to a practical task.",
+        "objective": "Check text contrast and reduced-motion settings.",
+        "exercise": "Check text contrast and reduced-motion settings. Write a short note describing your method, result and one improvement.",
+        "resource": "WCAG 2.2",
+        "url": "https://www.w3.org/TR/WCAG22/"
+      },
+      {
+        "id": "audit",
+        "name": "Accessibility evaluation",
+        "hours": 18,
+        "description": "Learn accessibility evaluation through the linked documentation, then apply it to a practical task.",
+        "objective": "Combine manual checks with an automated scan and retest changes.",
+        "exercise": "Combine manual checks with an automated scan and retest changes. Write a short note describing your method, result and one improvement.",
+        "resource": "W3C WAI evaluation",
+        "url": "https://www.w3.org/WAI/test-evaluate/"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Accessible resource directory",
+        "description": "Audit keyboard, screen reader and contrast behavior of a local website.",
+        "criteria": [
+          "Documented manual and automated checks",
+          "WCAG-informed remediation",
+          "Retest and limitations"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "writer",
+    "name": "Technical Writer",
+    "category": "Quality & Product",
+    "icon": "book",
+    "level": "Starter roadmap",
+    "color": "#f4ecd8",
+    "description": "Explain complex systems with clear, usable documentation.",
+    "outcome": "Produce a tested developer guide and API reference.",
+    "modules": [
+      {
+        "id": "audience",
+        "name": "Audience and documentation goals",
+        "hours": 12,
+        "description": "Learn audience and documentation goals through the linked documentation, then apply it to a practical task.",
+        "objective": "Define audience, tasks and prerequisites for a guide.",
+        "exercise": "Define audience, tasks and prerequisites for a guide. Write a short note describing your method, result and one improvement.",
+        "resource": "Google technical writing course",
+        "url": "https://developers.google.com/tech-writing"
+      },
+      {
+        "id": "clarity",
+        "name": "Clear technical prose",
+        "hours": 16,
+        "description": "Learn clear technical prose through the linked documentation, then apply it to a practical task.",
+        "objective": "Rewrite an unclear setup guide using direct language.",
+        "exercise": "Rewrite an unclear setup guide using direct language. Write a short note describing your method, result and one improvement.",
+        "resource": "Google developer documentation style guide",
+        "url": "https://developers.google.com/style"
+      },
+      {
+        "id": "docs",
+        "name": "Docs as code",
+        "hours": 16,
+        "description": "Learn docs as code through the linked documentation, then apply it to a practical task.",
+        "objective": "Organize Markdown docs in a version-controlled repo.",
+        "exercise": "Organize Markdown docs in a version-controlled repo. Write a short note describing your method, result and one improvement.",
+        "resource": "Write the Docs guide",
+        "url": "https://www.writethedocs.org/guide/"
+      },
+      {
+        "id": "api",
+        "name": "API documentation",
+        "hours": 18,
+        "description": "Learn api documentation through the linked documentation, then apply it to a practical task.",
+        "objective": "Document requests, responses and errors for a sample API.",
+        "exercise": "Document requests, responses and errors for a sample API. Write a short note describing your method, result and one improvement.",
+        "resource": "OpenAPI Initiative",
+        "url": "https://www.openapis.org/"
+      },
+      {
+        "id": "review",
+        "name": "Testing and maintenance",
+        "hours": 14,
+        "description": "Learn testing and maintenance through the linked documentation, then apply it to a practical task.",
+        "objective": "Ask a consenting reader to follow the guide and revise it.",
+        "exercise": "Ask a consenting reader to follow the guide and revise it. Write a short note describing your method, result and one improvement.",
+        "resource": "Google technical writing course",
+        "url": "https://developers.google.com/tech-writing"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Developer onboarding guide",
+        "description": "Document setup and common workflows for a sample application.",
+        "criteria": [
+          "Tested steps and examples",
+          "Consistent information architecture",
+          "Revision and feedback"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "embedded",
+    "name": "Embedded & IoT Developer",
+    "category": "Development",
+    "icon": "cpu",
+    "level": "Starter roadmap",
+    "color": "#ddecf4",
+    "description": "Build reliable software for devices and simulated sensors.",
+    "outcome": "Create a small sensor-monitoring prototype with safe test hardware.",
+    "modules": [
+      {
+        "id": "electronics",
+        "name": "Device fundamentals",
+        "hours": 16,
+        "description": "Learn device fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Simulate a basic low-voltage sensor circuit.",
+        "exercise": "Simulate a basic low-voltage sensor circuit. Write a short note describing your method, result and one improvement.",
+        "resource": "Arduino documentation",
+        "url": "https://docs.arduino.cc/"
+      },
+      {
+        "id": "programming",
+        "name": "Embedded C/C++",
+        "hours": 22,
+        "description": "Learn embedded c/c++ through the linked documentation, then apply it to a practical task.",
+        "objective": "Read and report a virtual sensor value in a loop.",
+        "exercise": "Read and report a virtual sensor value in a loop. Write a short note describing your method, result and one improvement.",
+        "resource": "Arduino documentation",
+        "url": "https://docs.arduino.cc/"
+      },
+      {
+        "id": "protocol",
+        "name": "Device communication",
+        "hours": 20,
+        "description": "Learn device communication through the linked documentation, then apply it to a practical task.",
+        "objective": "Send simulated sensor readings through a local message broker.",
+        "exercise": "Send simulated sensor readings through a local message broker. Write a short note describing your method, result and one improvement.",
+        "resource": "MQTT.org",
+        "url": "https://mqtt.org/"
+      },
+      {
+        "id": "edge",
+        "name": "Edge data handling",
+        "hours": 18,
+        "description": "Learn edge data handling through the linked documentation, then apply it to a practical task.",
+        "objective": "Validate, buffer and timestamp test readings.",
+        "exercise": "Validate, buffer and timestamp test readings. Write a short note describing your method, result and one improvement.",
+        "resource": "ESP-IDF documentation",
+        "url": "https://docs.espressif.com/projects/esp-idf/en/stable/"
+      },
+      {
+        "id": "quality",
+        "name": "Device testing and security",
+        "hours": 18,
+        "description": "Learn device testing and security through the linked documentation, then apply it to a practical task.",
+        "objective": "Test offline behavior and document update and access controls.",
+        "exercise": "Test offline behavior and document update and access controls. Write a short note describing your method, result and one improvement.",
+        "resource": "NIST IoT cybersecurity",
+        "url": "https://www.nist.gov/programs-projects/nist-cybersecurity-iot-program"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Environmental sensor dashboard",
+        "description": "Use simulated or low-voltage development sensors and display readings.",
+        "criteria": [
+          "Safe data acquisition",
+          "Validated message transport",
+          "Document reliability and power assumptions"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  },
+  {
+    "id": "support",
+    "name": "Technical Support Engineer",
+    "category": "Quality & Product",
+    "icon": "headset",
+    "level": "Starter roadmap",
+    "color": "#f4ecd8",
+    "description": "Troubleshoot software and explain solutions to users clearly.",
+    "outcome": "Resolve reproducible local incidents with documented support procedures.",
+    "modules": [
+      {
+        "id": "systems",
+        "name": "Systems fundamentals",
+        "hours": 16,
+        "description": "Learn systems fundamentals through the linked documentation, then apply it to a practical task.",
+        "objective": "Document operating system, network and application information.",
+        "exercise": "Document operating system, network and application information. Write a short note describing your method, result and one improvement.",
+        "resource": "Microsoft Learn Windows",
+        "url": "https://learn.microsoft.com/en-us/windows/"
+      },
+      {
+        "id": "network",
+        "name": "Connectivity troubleshooting",
+        "hours": 16,
+        "description": "Learn connectivity troubleshooting through the linked documentation, then apply it to a practical task.",
+        "objective": "Diagnose a simulated DNS or service availability issue.",
+        "exercise": "Diagnose a simulated DNS or service availability issue. Write a short note describing your method, result and one improvement.",
+        "resource": "Cisco Skills for All",
+        "url": "https://skillsforall.com/"
+      },
+      {
+        "id": "logs",
+        "name": "Logs and error diagnosis",
+        "hours": 18,
+        "description": "Learn logs and error diagnosis through the linked documentation, then apply it to a practical task.",
+        "objective": "Analyze sample request logs and classify errors.",
+        "exercise": "Analyze sample request logs and classify errors. Write a short note describing your method, result and one improvement.",
+        "resource": "MDN HTTP",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+      },
+      {
+        "id": "support",
+        "name": "Support communication",
+        "hours": 14,
+        "description": "Learn support communication through the linked documentation, then apply it to a practical task.",
+        "objective": "Write a user-facing issue response with clear next steps.",
+        "exercise": "Write a user-facing issue response with clear next steps. Write a short note describing your method, result and one improvement.",
+        "resource": "Atlassian ITSM resources",
+        "url": "https://www.atlassian.com/itsm"
+      },
+      {
+        "id": "escalation",
+        "name": "Incident and escalation",
+        "hours": 16,
+        "description": "Learn incident and escalation through the linked documentation, then apply it to a practical task.",
+        "objective": "Create an escalation checklist and a concise case record.",
+        "exercise": "Create an escalation checklist and a concise case record. Write a short note describing your method, result and one improvement.",
+        "resource": "Atlassian ITSM resources",
+        "url": "https://www.atlassian.com/itsm"
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-project",
+        "name": "Support troubleshooting playbook",
+        "description": "Create a diagnostic flow for common local web application problems.",
+        "criteria": [
+          "Clear triage questions",
+          "Reproducible checks",
+          "Safe escalation and documentation"
+        ],
+        "difficulty": "Intermediate"
+      }
+    ]
+  }
+]
