@@ -1,0 +1,1522 @@
+{
+  "frontend:web": {
+    "q": "Which part of an HTTP response tells a browser whether the request succeeded?",
+    "options": [
+      "The URL fragment",
+      "The status code",
+      "The CSS selector"
+    ],
+    "answer": 1,
+    "explanation": "HTTP status codes communicate the result of a request."
+  },
+  "frontend:html-css": {
+    "q": "Which element gives a navigation region semantic meaning?",
+    "options": [
+      "<div>",
+      "<span>",
+      "<nav>"
+    ],
+    "answer": 2,
+    "explanation": "The nav element identifies a section of navigation links."
+  },
+  "frontend:javascript": {
+    "q": "What does an async function return?",
+    "options": [
+      "A Promise",
+      "Always a number",
+      "Only a callback"
+    ],
+    "answer": 0,
+    "explanation": "An async function returns a Promise, even when returning a plain value."
+  },
+  "frontend:git": {
+    "q": "Which Git command records staged changes in the repository history?",
+    "options": [
+      "git pull",
+      "git commit",
+      "git status"
+    ],
+    "answer": 1,
+    "explanation": "git commit creates a commit from the staged changes."
+  },
+  "frontend:react": {
+    "q": "What is the appropriate way to update local component state in React?",
+    "options": [
+      "Mutate the rendered HTML",
+      "Directly assign the state variable",
+      "Call its state setter"
+    ],
+    "answer": 2,
+    "explanation": "A state setter schedules React to render using the new state."
+  },
+  "frontend:apis": {
+    "q": "Why should an API-driven page have an error state?",
+    "options": [
+      "Network requests may fail or return unexpected responses",
+      "It prevents all network failures",
+      "It makes every server response successful"
+    ],
+    "answer": 0,
+    "explanation": "Explicit error feedback and retry controls make failure understandable and recoverable."
+  },
+  "frontend:accessibility": {
+    "q": "What is a useful keyboard-accessibility check?",
+    "options": [
+      "Hide all focus outlines",
+      "Verify that all interactive controls can receive visible focus",
+      "Use color alone for every status"
+    ],
+    "answer": 1,
+    "explanation": "Keyboard users should reach and identify interactive elements with visible focus."
+  },
+  "frontend:deploy": {
+    "q": "What should you do before shipping a production frontend build?",
+    "options": [
+      "Put server secrets in the client bundle",
+      "Skip testing if it looks correct",
+      "Test the built application and its deployed routes"
+    ],
+    "answer": 2,
+    "explanation": "A production build can behave differently from a dev server; smoke-test the deployed experience."
+  },
+  "backend:programming": {
+    "q": "Why should a function that handles inventory quantities validate its input?",
+    "options": [
+      "To reject impossible or invalid values",
+      "To prevent functions returning values",
+      "To make every input a string"
+    ],
+    "answer": 0,
+    "explanation": "Validation prevents invalid data from corrupting downstream logic."
+  },
+  "backend:http": {
+    "q": "What status code conventionally indicates a missing resource?",
+    "options": [
+      "200",
+      "404",
+      "201"
+    ],
+    "answer": 1,
+    "explanation": "404 means the server could not find the requested resource."
+  },
+  "backend:node": {
+    "q": "Which part of Express can run validation before a route handler?",
+    "options": [
+      "CSS",
+      "HTML templates",
+      "Middleware"
+    ],
+    "answer": 2,
+    "explanation": "Middleware can inspect requests and handle validation before a route function."
+  },
+  "backend:database": {
+    "q": "What helps prevent duplicate users with the same email?",
+    "options": [
+      "A unique index",
+      "A random background color",
+      "A longer collection name"
+    ],
+    "answer": 0,
+    "explanation": "A unique index enforces uniqueness at the database layer."
+  },
+  "backend:auth": {
+    "q": "What must a server verify before returning a user's private document?",
+    "options": [
+      "Whether the browser has a dark theme",
+      "The authenticated user's authorization to access that document",
+      "Only whether the requested ID exists"
+    ],
+    "answer": 1,
+    "explanation": "Authentication establishes identity; authorization checks permission for the specific resource."
+  },
+  "backend:testing": {
+    "q": "Which API test helps detect broken ownership control?",
+    "options": [
+      "Test only valid requests by the owner",
+      "Check that the homepage renders",
+      "Attempt to read another user's private resource with a different authenticated account"
+    ],
+    "answer": 2,
+    "explanation": "A cross-account authorization test verifies that private data remains isolated."
+  },
+  "backend:release": {
+    "q": "Where should database credentials be configured?",
+    "options": [
+      "Server environment variables or a secrets manager",
+      "Public frontend code",
+      "A public README"
+    ],
+    "answer": 0,
+    "explanation": "Server credentials must remain server-side and outside public repositories."
+  },
+  "data:spreadsheet": {
+    "q": "What is a pivot table useful for?",
+    "options": [
+      "Deleting all original data",
+      "Summarizing data by categories",
+      "Encrypting a spreadsheet"
+    ],
+    "answer": 1,
+    "explanation": "Pivot tables summarize rows by categories and aggregate values."
+  },
+  "data:sql": {
+    "q": "Which SQL clause groups rows before aggregate results are calculated?",
+    "options": [
+      "ORDER BY",
+      "LIMIT",
+      "GROUP BY"
+    ],
+    "answer": 2,
+    "explanation": "GROUP BY collects related rows for aggregate functions such as SUM and COUNT."
+  },
+  "data:cleaning": {
+    "q": "How should you handle a missing value in a dataset?",
+    "options": [
+      "Inspect its meaning and document the chosen treatment",
+      "Replace all missing values blindly with zero",
+      "Delete the entire dataset"
+    ],
+    "answer": 0,
+    "explanation": "The appropriate treatment depends on the cause and the analysis; document the decision."
+  },
+  "data:analysis": {
+    "q": "A correlation between two variables means what?",
+    "options": [
+      "One always causes the other",
+      "They exhibit a statistical relationship, not necessarily causation",
+      "The dataset has no uncertainty"
+    ],
+    "answer": 1,
+    "explanation": "Correlation alone does not establish causation."
+  },
+  "data:visualization": {
+    "q": "Which chart is generally appropriate for showing a trend over time?",
+    "options": [
+      "A random decorative illustration",
+      "A pie chart with many dates",
+      "A line chart with labeled time and values"
+    ],
+    "answer": 2,
+    "explanation": "A line chart can make ordered change over time legible."
+  },
+  "data:story": {
+    "q": "What makes an analysis recommendation more credible?",
+    "options": [
+      "Clear evidence, assumptions and limitations",
+      "Omitting sources",
+      "Using the most dramatic color palette"
+    ],
+    "answer": 0,
+    "explanation": "Readers should be able to trace the evidence and understand limitations."
+  },
+  "design:research": {
+    "q": "What is a useful research interview question?",
+    "options": [
+      "You love our design, right?",
+      "Can you describe the last time you tried this task?",
+      "Should we make the button green?"
+    ],
+    "answer": 1,
+    "explanation": "Open-ended questions about actual behavior reduce leading assumptions."
+  },
+  "design:problem": {
+    "q": "A strong problem statement should focus on what?",
+    "options": [
+      "A favorite visual style",
+      "A predetermined feature",
+      "A user need and the context of the problem"
+    ],
+    "answer": 2,
+    "explanation": "Define the need and context before committing to a specific solution."
+  },
+  "design:architecture": {
+    "q": "What helps a user locate related content?",
+    "options": [
+      "Clear groups and meaningful labels",
+      "Random menu ordering",
+      "Decorative animation on every click"
+    ],
+    "answer": 0,
+    "explanation": "Information architecture organizes related information using understandable labels."
+  },
+  "design:wireframe": {
+    "q": "What should a low-fidelity wireframe prioritize?",
+    "options": [
+      "Pixel-perfect shadows",
+      "Layout, hierarchy and task flow",
+      "Final photography"
+    ],
+    "answer": 1,
+    "explanation": "Low-fidelity designs help validate structure and interaction before visual polish."
+  },
+  "design:prototype": {
+    "q": "What is the main purpose of a usability test?",
+    "options": [
+      "Convince users the design is perfect",
+      "Collect only compliments",
+      "Observe whether users can complete realistic tasks"
+    ],
+    "answer": 2,
+    "explanation": "Observing task performance reveals issues and opportunities for improvement."
+  },
+  "design:case-study": {
+    "q": "How should you communicate accessibility and usability decisions in a case study?",
+    "options": [
+      "Describe evidence, iterations and limitations",
+      "Claim every user loved the design",
+      "Omit any issues found"
+    ],
+    "answer": 0,
+    "explanation": "Transparent evidence and iterations show a thoughtful, accountable design process."
+  },
+  "fullstack:web": {
+    "q": "What should a client do while a request is in progress?",
+    "options": [
+      "Block all keyboard input",
+      "Render a fake success message",
+      "Show a loading state"
+    ],
+    "answer": 2,
+    "explanation": "Show a loading state. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "fullstack:react": {
+    "q": "What shares a value with multiple child components?",
+    "options": [
+      "Duplicating unrelated global variables",
+      "Lifting state to their common parent",
+      "Editing the DOM manually"
+    ],
+    "answer": 1,
+    "explanation": "Lifting state to their common parent. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "fullstack:api": {
+    "q": "Which HTTP method normally creates a record?",
+    "options": [
+      "HEAD",
+      "GET",
+      "POST"
+    ],
+    "answer": 2,
+    "explanation": "POST. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "fullstack:database": {
+    "q": "Where should a database password be kept?",
+    "options": [
+      "Server environment configuration",
+      "Public frontend bundle",
+      "CSS source"
+    ],
+    "answer": 0,
+    "explanation": "Server environment configuration. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "fullstack:release": {
+    "q": "What should a CI build do on a failing test?",
+    "options": [
+      "Fail the check",
+      "Silently ignore it",
+      "Remove the test"
+    ],
+    "answer": 0,
+    "explanation": "Fail the check. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "mobile:mobile-ui": {
+    "q": "What improves touch usability?",
+    "options": [
+      "Tiny controls",
+      "Hover-only actions",
+      "Adequately sized touch targets"
+    ],
+    "answer": 2,
+    "explanation": "Adequately sized touch targets. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "mobile:native": {
+    "q": "Which component renders text in React Native?",
+    "options": [
+      "div",
+      "Text",
+      "canvas"
+    ],
+    "answer": 1,
+    "explanation": "Text. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "mobile:navigation": {
+    "q": "What identifies the item on a detail screen?",
+    "options": [
+      "Phone model",
+      "Screen background color",
+      "Route parameter"
+    ],
+    "answer": 2,
+    "explanation": "Route parameter. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "mobile:offline": {
+    "q": "What does local persistence allow?",
+    "options": [
+      "Automatic encryption of every field",
+      "Guaranteed cloud synchronization",
+      "Reading saved data without a network"
+    ],
+    "answer": 2,
+    "explanation": "Reading saved data without a network. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "mobile:quality": {
+    "q": "What should be tested on different phones?",
+    "options": [
+      "Only the app name",
+      "Only the logo",
+      "Layout, touch targets and permissions"
+    ],
+    "answer": 2,
+    "explanation": "Layout, touch targets and permissions. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "java:core": {
+    "q": "Which structure stores unique items?",
+    "options": [
+      "Set",
+      "List always",
+      "String"
+    ],
+    "answer": 0,
+    "explanation": "Set. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "java:oop": {
+    "q": "What does encapsulation protect?",
+    "options": [
+      "The project filename",
+      "Network latency",
+      "An object's internal state"
+    ],
+    "answer": 2,
+    "explanation": "An object's internal state. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "java:testing": {
+    "q": "What should a unit test target?",
+    "options": [
+      "A specific behavior",
+      "Only deployment",
+      "Every screen manually"
+    ],
+    "answer": 0,
+    "explanation": "A specific behavior. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "java:spring": {
+    "q": "Which component normally handles web requests?",
+    "options": [
+      "Controller",
+      "CSS selector",
+      "Database index"
+    ],
+    "answer": 0,
+    "explanation": "Controller. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "java:sql": {
+    "q": "What does a primary key ensure?",
+    "options": [
+      "Fastest possible network",
+      "Unique row identification",
+      "Automatic backups"
+    ],
+    "answer": 1,
+    "explanation": "Unique row identification. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "python:language": {
+    "q": "Which feature handles recoverable errors?",
+    "options": [
+      "try/except",
+      "A comment",
+      "An import alias"
+    ],
+    "answer": 0,
+    "explanation": "try/except. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "python:automation": {
+    "q": "What is pathlib used for?",
+    "options": [
+      "GPU allocation",
+      "HTML rendering",
+      "File system paths"
+    ],
+    "answer": 2,
+    "explanation": "File system paths. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "python:testing": {
+    "q": "What should a test assertion verify?",
+    "options": [
+      "An expected result",
+      "The editor theme",
+      "A random print statement"
+    ],
+    "answer": 0,
+    "explanation": "An expected result. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "python:api": {
+    "q": "What should validation do?",
+    "options": [
+      "Hide API errors",
+      "Trust every field",
+      "Reject malformed input"
+    ],
+    "answer": 2,
+    "explanation": "Reject malformed input. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "python:database": {
+    "q": "What should a transaction guarantee?",
+    "options": [
+      "Unlimited storage",
+      "A different browser theme",
+      "A coherent set of changes"
+    ],
+    "answer": 2,
+    "explanation": "A coherent set of changes. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dotnet:csharp": {
+    "q": "What is a C# interface useful for?",
+    "options": [
+      "Defining a behavioral contract",
+      "Storing database passwords",
+      "Changing a CSS color"
+    ],
+    "answer": 0,
+    "explanation": "Defining a behavioral contract. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dotnet:linq": {
+    "q": "What does Where return?",
+    "options": [
+      "A database password",
+      "Items matching a predicate",
+      "All items sorted automatically"
+    ],
+    "answer": 1,
+    "explanation": "Items matching a predicate. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dotnet:asp": {
+    "q": "What should invalid input return?",
+    "options": [
+      "An appropriate client error",
+      "A raw stack trace",
+      "Always 200 OK"
+    ],
+    "answer": 0,
+    "explanation": "An appropriate client error. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dotnet:ef": {
+    "q": "What do migrations manage?",
+    "options": [
+      "Browser cookies",
+      "HTML animations",
+      "Database schema evolution"
+    ],
+    "answer": 2,
+    "explanation": "Database schema evolution. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dotnet:tests": {
+    "q": "What should a regression test detect?",
+    "options": [
+      "Previously fixed behavior breaking again",
+      "Only syntax highlighting",
+      "File size alone"
+    ],
+    "answer": 0,
+    "explanation": "Previously fixed behavior breaking again. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "game:design": {
+    "q": "What is a core game loop?",
+    "options": [
+      "The repeating player activity and feedback",
+      "A logo animation",
+      "A database migration"
+    ],
+    "answer": 0,
+    "explanation": "The repeating player activity and feedback. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "game:engine": {
+    "q": "What is a scene composed of?",
+    "options": [
+      "A tree of nodes",
+      "HTML links",
+      "SQL rows only"
+    ],
+    "answer": 0,
+    "explanation": "A tree of nodes. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "game:input": {
+    "q": "Why use delta time?",
+    "options": [
+      "To encrypt game assets",
+      "To account for frame rate differences",
+      "To remove input support"
+    ],
+    "answer": 1,
+    "explanation": "To account for frame rate differences. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "game:ui": {
+    "q": "What supports keyboard play?",
+    "options": [
+      "Hover-only menus",
+      "Configurable controls and visible focus",
+      "Removing pause"
+    ],
+    "answer": 1,
+    "explanation": "Configurable controls and visible focus. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "game:release": {
+    "q": "What is useful playtest evidence?",
+    "options": [
+      "Invented downloads",
+      "Only developer preference",
+      "Observed player behavior"
+    ],
+    "answer": 2,
+    "explanation": "Observed player behavior. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "datascience:python": {
+    "q": "How should missing values be handled?",
+    "options": [
+      "Always replace all with zero",
+      "Choose a method appropriate to their cause",
+      "Ignore their existence"
+    ],
+    "answer": 1,
+    "explanation": "Choose a method appropriate to their cause. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "datascience:statistics": {
+    "q": "What does a confidence interval quantify?",
+    "options": [
+      "Uncertainty in an estimate",
+      "Guaranteed future values",
+      "Only the sample size"
+    ],
+    "answer": 0,
+    "explanation": "Uncertainty in an estimate. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "datascience:visual": {
+    "q": "What helps compare distributions?",
+    "options": [
+      "Random colors alone",
+      "Appropriate histograms or box plots",
+      "Unlabeled 3D charts"
+    ],
+    "answer": 1,
+    "explanation": "Appropriate histograms or box plots. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "datascience:models": {
+    "q": "Why keep a test set separate?",
+    "options": [
+      "Train on labels twice",
+      "Estimate performance on unseen data",
+      "Make accuracy always perfect"
+    ],
+    "answer": 1,
+    "explanation": "Estimate performance on unseen data. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "datascience:report": {
+    "q": "What makes a result reproducible?",
+    "options": [
+      "Removing all sources",
+      "A screenshot only",
+      "Documented data, code and steps"
+    ],
+    "answer": 2,
+    "explanation": "Documented data, code and steps. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dataengineer:sql": {
+    "q": "What does a JOIN combine?",
+    "options": [
+      "Related rows using a condition",
+      "Passwords",
+      "Browser frames"
+    ],
+    "answer": 0,
+    "explanation": "Related rows using a condition. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dataengineer:python": {
+    "q": "What makes ingestion idempotent?",
+    "options": [
+      "Rerunning does not create unintended duplicates",
+      "Rerunning always duplicates all rows",
+      "Ignoring keys"
+    ],
+    "answer": 0,
+    "explanation": "Rerunning does not create unintended duplicates. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dataengineer:transform": {
+    "q": "What does a uniqueness test detect?",
+    "options": [
+      "Duplicate key values",
+      "Color contrast",
+      "Network bandwidth"
+    ],
+    "answer": 0,
+    "explanation": "Duplicate key values. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dataengineer:orchestration": {
+    "q": "What does a DAG represent?",
+    "options": [
+      "Directed acyclic task dependencies",
+      "A password policy",
+      "A single chart"
+    ],
+    "answer": 0,
+    "explanation": "Directed acyclic task dependencies. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dataengineer:quality": {
+    "q": "What should happen when required validation fails?",
+    "options": [
+      "Stop or quarantine invalid data",
+      "Publish silently",
+      "Delete all source data"
+    ],
+    "answer": 0,
+    "explanation": "Stop or quarantine invalid data. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ml:data": {
+    "q": "Where should a scaler be fitted?",
+    "options": [
+      "Training split only",
+      "Production predictions only",
+      "Test split and training split together"
+    ],
+    "answer": 0,
+    "explanation": "Training split only. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ml:model": {
+    "q": "What is overfitting?",
+    "options": [
+      "Fast inference",
+      "A model with no parameters",
+      "Learning training-specific noise"
+    ],
+    "answer": 2,
+    "explanation": "Learning training-specific noise. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ml:deep": {
+    "q": "What updates model parameters?",
+    "options": [
+      "A SQL index",
+      "An optimizer using gradients",
+      "A CSS rule"
+    ],
+    "answer": 1,
+    "explanation": "An optimizer using gradients. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ml:serve": {
+    "q": "Why validate inference inputs?",
+    "options": [
+      "Guarantee perfect predictions",
+      "Skip evaluation",
+      "Avoid unexpected feature shapes and values"
+    ],
+    "answer": 2,
+    "explanation": "Avoid unexpected feature shapes and values. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ml:monitor": {
+    "q": "What can data drift affect?",
+    "options": [
+      "Prediction reliability",
+      "Only interface colors",
+      "The URL scheme"
+    ],
+    "answer": 0,
+    "explanation": "Prediction reliability. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ai:llm": {
+    "q": "What does a tokenizer do?",
+    "options": [
+      "Convert text into model tokens",
+      "Verify every claim",
+      "Encrypt every database"
+    ],
+    "answer": 0,
+    "explanation": "Convert text into model tokens. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ai:prompt": {
+    "q": "What is a useful evaluation set?",
+    "options": [
+      "Random scores",
+      "Representative examples with success criteria",
+      "Only cherry-picked successes"
+    ],
+    "answer": 1,
+    "explanation": "Representative examples with success criteria. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ai:retrieval": {
+    "q": "What do embeddings represent?",
+    "options": [
+      "Numerical representations of inputs",
+      "User passwords",
+      "Guaranteed factual truth"
+    ],
+    "answer": 0,
+    "explanation": "Numerical representations of inputs. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ai:integration": {
+    "q": "What should happen on an unavailable model?",
+    "options": [
+      "Show a clear fallback or error",
+      "Claim the task succeeded",
+      "Fabricate an answer"
+    ],
+    "answer": 0,
+    "explanation": "Show a clear fallback or error. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "ai:responsible": {
+    "q": "What should a model answer with insufficient evidence?",
+    "options": [
+      "Always be confident",
+      "Communicate uncertainty",
+      "Invent a citation"
+    ],
+    "answer": 1,
+    "explanation": "Communicate uncertainty. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "bi:data": {
+    "q": "What is a metric definition for?",
+    "options": [
+      "Consistent calculation and interpretation",
+      "Increasing every number",
+      "Decorating a dashboard"
+    ],
+    "answer": 0,
+    "explanation": "Consistent calculation and interpretation. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "bi:sql": {
+    "q": "Which clause groups rows for aggregation?",
+    "options": [
+      "LIMIT",
+      "GROUP BY",
+      "ORDER BY alone"
+    ],
+    "answer": 1,
+    "explanation": "GROUP BY. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "bi:model": {
+    "q": "What is a fact table typically used for?",
+    "options": [
+      "Recording measurable events",
+      "Only user names",
+      "Storing font files"
+    ],
+    "answer": 0,
+    "explanation": "Recording measurable events. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "bi:reports": {
+    "q": "What does an explicit measure define?",
+    "options": [
+      "A database login",
+      "A reusable calculation",
+      "A static screenshot"
+    ],
+    "answer": 1,
+    "explanation": "A reusable calculation. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "bi:quality": {
+    "q": "What should a report owner validate?",
+    "options": [
+      "Metric totals and permissions",
+      "Audience size claims",
+      "Only color palette"
+    ],
+    "answer": 0,
+    "explanation": "Metric totals and permissions. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cloud:linux": {
+    "q": "What maps a domain name to an address?",
+    "options": [
+      "Git",
+      "HTML",
+      "DNS"
+    ],
+    "answer": 2,
+    "explanation": "DNS. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cloud:fundamentals": {
+    "q": "What is an availability zone used for?",
+    "options": [
+      "Separating infrastructure failure domains",
+      "Password hashing",
+      "Naming CSS classes"
+    ],
+    "answer": 0,
+    "explanation": "Separating infrastructure failure domains. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cloud:identity": {
+    "q": "What is least privilege?",
+    "options": [
+      "Give every user administrator access",
+      "Disable account logging",
+      "Grant only necessary permissions"
+    ],
+    "answer": 2,
+    "explanation": "Grant only necessary permissions. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cloud:deploy": {
+    "q": "What does a Terraform plan describe?",
+    "options": [
+      "Proposed infrastructure changes",
+      "Finished UI screenshots",
+      "All future costs exactly"
+    ],
+    "answer": 0,
+    "explanation": "Proposed infrastructure changes. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cloud:operations": {
+    "q": "What helps avoid unexpected cloud bills?",
+    "options": [
+      "Ignore usage",
+      "Leave all environments running",
+      "Budgets, alerts and resource cleanup"
+    ],
+    "answer": 2,
+    "explanation": "Budgets, alerts and resource cleanup. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "devops:linux": {
+    "q": "Why version build scripts?",
+    "options": [
+      "Hide all changes",
+      "Replace all tests",
+      "Review and reproduce changes"
+    ],
+    "answer": 2,
+    "explanation": "Review and reproduce changes. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "devops:containers": {
+    "q": "What does a container image describe?",
+    "options": [
+      "A user database password",
+      "A cloud bill",
+      "A packaged runnable filesystem and configuration"
+    ],
+    "answer": 2,
+    "explanation": "A packaged runnable filesystem and configuration. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "devops:ci": {
+    "q": "What should happen when CI fails?",
+    "options": [
+      "Deploy automatically anyway",
+      "Block promotion until resolved",
+      "Mark every test passed"
+    ],
+    "answer": 1,
+    "explanation": "Block promotion until resolved. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "devops:kubernetes": {
+    "q": "What is a Deployment used for?",
+    "options": [
+      "Write a database query",
+      "Manage replicated application workloads",
+      "Create logo artwork"
+    ],
+    "answer": 1,
+    "explanation": "Manage replicated application workloads. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "devops:release": {
+    "q": "What enables a safer release?",
+    "options": [
+      "No monitoring",
+      "Always deploy all changes instantly",
+      "Health checks and a rollback strategy"
+    ],
+    "answer": 2,
+    "explanation": "Health checks and a rollback strategy. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "sre:foundations": {
+    "q": "What does an SLO specify?",
+    "options": [
+      "A pixel size",
+      "A measurable reliability target",
+      "A sales guarantee"
+    ],
+    "answer": 1,
+    "explanation": "A measurable reliability target. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "sre:monitoring": {
+    "q": "What does an error rate measure?",
+    "options": [
+      "Fraction of failed requests",
+      "All users worldwide",
+      "Service font size"
+    ],
+    "answer": 0,
+    "explanation": "Fraction of failed requests. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "sre:incident": {
+    "q": "What helps an incident team?",
+    "options": [
+      "Clear ownership and communication",
+      "Blaming first responders",
+      "Hiding impact"
+    ],
+    "answer": 0,
+    "explanation": "Clear ownership and communication. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "sre:capacity": {
+    "q": "Why load-test a local service?",
+    "options": [
+      "Attack public servers",
+      "Guarantee no outages",
+      "Discover bottlenecks under controlled traffic"
+    ],
+    "answer": 2,
+    "explanation": "Discover bottlenecks under controlled traffic. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "sre:automation": {
+    "q": "What is a readiness probe used for?",
+    "options": [
+      "Identify when a workload can receive traffic",
+      "Generate a secret",
+      "Disable authentication"
+    ],
+    "answer": 0,
+    "explanation": "Identify when a workload can receive traffic. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cyber:network": {
+    "q": "What does TLS protect in transit?",
+    "options": [
+      "Every stored file by default",
+      "Confidentiality and integrity of traffic",
+      "Hardware capacity"
+    ],
+    "answer": 1,
+    "explanation": "Confidentiality and integrity of traffic. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cyber:risk": {
+    "q": "What does risk assessment consider?",
+    "options": [
+      "Only the logo",
+      "Likelihood and impact",
+      "Only software price"
+    ],
+    "answer": 1,
+    "explanation": "Likelihood and impact. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cyber:web": {
+    "q": "What reduces injection risk?",
+    "options": [
+      "Disabling input checks",
+      "Parameterized queries",
+      "Concatenating untrusted strings"
+    ],
+    "answer": 1,
+    "explanation": "Parameterized queries. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cyber:logs": {
+    "q": "What makes a log useful?",
+    "options": [
+      "Accurate event context and timestamps",
+      "Only aesthetic formatting",
+      "Storing plaintext passwords"
+    ],
+    "answer": 0,
+    "explanation": "Accurate event context and timestamps. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "cyber:response": {
+    "q": "What is a priority during incident response?",
+    "options": [
+      "Publish private details",
+      "Destroy every log",
+      "Limit harm and preserve evidence"
+    ],
+    "answer": 2,
+    "explanation": "Limit harm and preserve evidence. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "qa:testdesign": {
+    "q": "What is boundary value testing?",
+    "options": [
+      "Choosing only random colors",
+      "Testing values at and near limits",
+      "Skipping invalid inputs"
+    ],
+    "answer": 1,
+    "explanation": "Testing values at and near limits. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "qa:api": {
+    "q": "What should an API test assert?",
+    "options": [
+      "Always a successful response",
+      "Only request duration",
+      "Expected status and response behavior"
+    ],
+    "answer": 2,
+    "explanation": "Expected status and response behavior. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "qa:ui": {
+    "q": "What is a resilient UI locator?",
+    "options": [
+      "A semantic role or stable test identifier",
+      "A brittle pixel coordinate",
+      "A random selector"
+    ],
+    "answer": 0,
+    "explanation": "A semantic role or stable test identifier. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "qa:ci": {
+    "q": "How should a flaky test be handled?",
+    "options": [
+      "Delete the test report",
+      "Investigate and fix its instability",
+      "Ignore all failures"
+    ],
+    "answer": 1,
+    "explanation": "Investigate and fix its instability. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "qa:defects": {
+    "q": "What makes a defect report actionable?",
+    "options": [
+      "Only a vague complaint",
+      "Steps, environment, expected and actual results",
+      "A fabricated severity"
+    ],
+    "answer": 1,
+    "explanation": "Steps, environment, expected and actual results. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dba:sql": {
+    "q": "What enforces referential integrity?",
+    "options": [
+      "A browser cookie",
+      "A foreign key",
+      "A chart label"
+    ],
+    "answer": 1,
+    "explanation": "A foreign key. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dba:admin": {
+    "q": "What limits a database user's actions?",
+    "options": [
+      "The operating system wallpaper",
+      "Screen resolution",
+      "Granted privileges"
+    ],
+    "answer": 2,
+    "explanation": "Granted privileges. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dba:query": {
+    "q": "What is an index trade-off?",
+    "options": [
+      "Guaranteed faster everything",
+      "No disk use",
+      "Faster some reads but extra write/storage overhead"
+    ],
+    "answer": 2,
+    "explanation": "Faster some reads but extra write/storage overhead. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dba:backup": {
+    "q": "How do you verify backup usability?",
+    "options": [
+      "Perform a successful test restore",
+      "Assume it works",
+      "Check only its filename"
+    ],
+    "answer": 0,
+    "explanation": "Perform a successful test restore. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "dba:monitor": {
+    "q": "What can long-running queries affect?",
+    "options": [
+      "Only font size",
+      "Domain registration",
+      "Resource contention and responsiveness"
+    ],
+    "answer": 2,
+    "explanation": "Resource contention and responsiveness. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "network:basics": {
+    "q": "What is a switch commonly used for?",
+    "options": [
+      "Forwarding frames on a local network",
+      "Rendering websites",
+      "Writing SQL"
+    ],
+    "answer": 0,
+    "explanation": "Forwarding frames on a local network. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "network:address": {
+    "q": "What does a subnet mask identify?",
+    "options": [
+      "The network portion of an IP address",
+      "Only the DNS domain",
+      "A user's password"
+    ],
+    "answer": 0,
+    "explanation": "The network portion of an IP address. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "network:routing": {
+    "q": "What does a router determine?",
+    "options": [
+      "Next hop toward a destination",
+      "Database column types",
+      "A CSS variable"
+    ],
+    "answer": 0,
+    "explanation": "Next hop toward a destination. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "network:security": {
+    "q": "Why segment a network?",
+    "options": [
+      "Turn off authentication",
+      "Expose all internal services",
+      "Limit unnecessary access across groups"
+    ],
+    "answer": 2,
+    "explanation": "Limit unnecessary access across groups. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "network:troubleshoot": {
+    "q": "What should troubleshooting start with?",
+    "options": [
+      "Delete all logs",
+      "Observe and isolate the failure",
+      "Randomly change everything"
+    ],
+    "answer": 1,
+    "explanation": "Observe and isolate the failure. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "product:discovery": {
+    "q": "What should discovery establish?",
+    "options": [
+      "An assumed feature list",
+      "A guaranteed revenue number",
+      "User needs and problem evidence"
+    ],
+    "answer": 2,
+    "explanation": "User needs and problem evidence. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "product:strategy": {
+    "q": "What is a useful product objective?",
+    "options": [
+      "A measurable outcome for users",
+      "A vague slogan",
+      "A list of buttons only"
+    ],
+    "answer": 0,
+    "explanation": "A measurable outcome for users. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "product:prioritization": {
+    "q": "Why consider effort and value?",
+    "options": [
+      "To ignore evidence",
+      "To make trade-offs explicit",
+      "To choose the longest task"
+    ],
+    "answer": 1,
+    "explanation": "To make trade-offs explicit. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "product:prototype": {
+    "q": "Why test early prototypes?",
+    "options": [
+      "Claim final success",
+      "Learn before costly implementation",
+      "Avoid all user feedback"
+    ],
+    "answer": 1,
+    "explanation": "Learn before costly implementation. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "product:measurement": {
+    "q": "What makes a metric useful?",
+    "options": [
+      "It connects to a meaningful outcome",
+      "It is always as large as possible",
+      "It is fabricated"
+    ],
+    "answer": 0,
+    "explanation": "It connects to a meaningful outcome. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "business:elicitation": {
+    "q": "What makes a requirement testable?",
+    "options": [
+      "Ambiguous wording",
+      "A preference without context",
+      "Specific observable acceptance criteria"
+    ],
+    "answer": 2,
+    "explanation": "Specific observable acceptance criteria. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "business:process": {
+    "q": "What is a process map used for?",
+    "options": [
+      "Encrypting records",
+      "Visualizing activities and decisions",
+      "Generating logos"
+    ],
+    "answer": 1,
+    "explanation": "Visualizing activities and decisions. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "business:analysis": {
+    "q": "What is a business rule?",
+    "options": [
+      "A color palette",
+      "A random suggestion",
+      "A constraint governing a process"
+    ],
+    "answer": 2,
+    "explanation": "A constraint governing a process. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "business:backlog": {
+    "q": "What should acceptance criteria describe?",
+    "options": [
+      "The programmer's name",
+      "Conditions for successful completion",
+      "Only a title"
+    ],
+    "answer": 1,
+    "explanation": "Conditions for successful completion. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "business:traceability": {
+    "q": "What supports traceability?",
+    "options": [
+      "Keeping everything implicit",
+      "Linking needs, requirements and tests",
+      "Deleting requirement history"
+    ],
+    "answer": 1,
+    "explanation": "Linking needs, requirements and tests. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "uxresearch:methods": {
+    "q": "What should a research plan include?",
+    "options": [
+      "Only preferred conclusions",
+      "Invented participants",
+      "Question, method and ethical safeguards"
+    ],
+    "answer": 2,
+    "explanation": "Question, method and ethical safeguards. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "uxresearch:interviews": {
+    "q": "What makes a question non-leading?",
+    "options": [
+      "It demands yes",
+      "It avoids suggesting the preferred response",
+      "It supplies the answer"
+    ],
+    "answer": 1,
+    "explanation": "It avoids suggesting the preferred response. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "uxresearch:usability": {
+    "q": "What should a usability test observe?",
+    "options": [
+      "Whether the researcher likes the colors",
+      "Only completion claims",
+      "How users attempt tasks"
+    ],
+    "answer": 2,
+    "explanation": "How users attempt tasks. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "uxresearch:synthesis": {
+    "q": "Why distinguish observation from inference?",
+    "options": [
+      "To keep conclusions grounded",
+      "To hide contrary feedback",
+      "To make findings sound certain"
+    ],
+    "answer": 0,
+    "explanation": "To keep conclusions grounded. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "uxresearch:report": {
+    "q": "What should a recommendation link to?",
+    "options": [
+      "Observed evidence and user impact",
+      "An invented quote",
+      "A decorative icon"
+    ],
+    "answer": 0,
+    "explanation": "Observed evidence and user impact. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "accessibility:principles": {
+    "q": "What does accessible design aim for?",
+    "options": [
+      "Only a dark theme",
+      "A single mouse-only interaction",
+      "Usability for people with diverse abilities"
+    ],
+    "answer": 2,
+    "explanation": "Usability for people with diverse abilities. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "accessibility:semantics": {
+    "q": "What connects a label to an input?",
+    "options": [
+      "A decorative border",
+      "A matching for/id relationship",
+      "Only placeholder text"
+    ],
+    "answer": 1,
+    "explanation": "A matching for/id relationship. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "accessibility:keyboard": {
+    "q": "What should keyboard focus be?",
+    "options": [
+      "Randomly moved",
+      "Visible and logically ordered",
+      "Always hidden"
+    ],
+    "answer": 1,
+    "explanation": "Visible and logically ordered. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "accessibility:visual": {
+    "q": "Why respect reduced motion?",
+    "options": [
+      "Some users experience motion sensitivity",
+      "To force animation",
+      "To remove all information"
+    ],
+    "answer": 0,
+    "explanation": "Some users experience motion sensitivity. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "accessibility:audit": {
+    "q": "Can automated checks detect every barrier?",
+    "options": [
+      "No, manual testing is also needed",
+      "Only if the screen is large",
+      "Yes, always"
+    ],
+    "answer": 0,
+    "explanation": "No, manual testing is also needed. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "writer:audience": {
+    "q": "What should a task guide focus on?",
+    "options": [
+      "Helping the reader complete a task",
+      "Writing for nobody",
+      "Listing every internal detail"
+    ],
+    "answer": 0,
+    "explanation": "Helping the reader complete a task. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "writer:clarity": {
+    "q": "What makes an instruction useful?",
+    "options": [
+      "Unnecessary jargon",
+      "A vague slogan",
+      "A concrete action and expected result"
+    ],
+    "answer": 2,
+    "explanation": "A concrete action and expected result. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "writer:docs": {
+    "q": "What does version control preserve?",
+    "options": [
+      "Change history and review",
+      "Only rendered screenshots",
+      "Email passwords"
+    ],
+    "answer": 0,
+    "explanation": "Change history and review. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "writer:api": {
+    "q": "What should API documentation include?",
+    "options": [
+      "An omitted authentication requirement",
+      "Inputs, outputs, errors and examples",
+      "Only the product name"
+    ],
+    "answer": 1,
+    "explanation": "Inputs, outputs, errors and examples. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "writer:review": {
+    "q": "How can setup instructions be validated?",
+    "options": [
+      "Follow them from a clean environment",
+      "Assume they work",
+      "Hide unsuccessful steps"
+    ],
+    "answer": 0,
+    "explanation": "Follow them from a clean environment. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "embedded:electronics": {
+    "q": "Why check a device's voltage rating?",
+    "options": [
+      "Make text clearer",
+      "Increase network speed",
+      "Avoid damaging components"
+    ],
+    "answer": 2,
+    "explanation": "Avoid damaging components. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "embedded:programming": {
+    "q": "Why prefer non-blocking timing?",
+    "options": [
+      "Increase delay indefinitely",
+      "Disable inputs",
+      "Keep the device responsive"
+    ],
+    "answer": 2,
+    "explanation": "Keep the device responsive. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "embedded:protocol": {
+    "q": "MQTT uses which messaging pattern?",
+    "options": [
+      "Direct screen capture",
+      "HTTP only",
+      "Publish and subscribe"
+    ],
+    "answer": 2,
+    "explanation": "Publish and subscribe. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "embedded:edge": {
+    "q": "Why buffer readings?",
+    "options": [
+      "Handle temporary connectivity loss",
+      "Guarantee sensors never fail",
+      "Erase timestamps"
+    ],
+    "answer": 0,
+    "explanation": "Handle temporary connectivity loss. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "embedded:quality": {
+    "q": "What supports IoT security?",
+    "options": [
+      "Disable logging",
+      "Restrict access and maintain updates",
+      "Ship default passwords forever"
+    ],
+    "answer": 1,
+    "explanation": "Restrict access and maintain updates. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "support:systems": {
+    "q": "What should triage establish first?",
+    "options": [
+      "An unrelated configuration",
+      "Who to blame",
+      "The issue and affected scope"
+    ],
+    "answer": 2,
+    "explanation": "The issue and affected scope. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "support:network": {
+    "q": "What can a failed DNS lookup indicate?",
+    "options": [
+      "An automatic password reset",
+      "A corrupt CSS color",
+      "Name resolution trouble"
+    ],
+    "answer": 2,
+    "explanation": "Name resolution trouble. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "support:logs": {
+    "q": "What does HTTP 404 normally indicate?",
+    "options": [
+      "Successful creation",
+      "Requested resource not found",
+      "Database encryption"
+    ],
+    "answer": 1,
+    "explanation": "Requested resource not found. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "support:support": {
+    "q": "What should good support communication include?",
+    "options": [
+      "Blaming the customer",
+      "Technical jargon only",
+      "Clear actions and expected outcome"
+    ],
+    "answer": 2,
+    "explanation": "Clear actions and expected outcome. Use the linked resource and practical exercise to reinforce this concept."
+  },
+  "support:escalation": {
+    "q": "When should a case be escalated?",
+    "options": [
+      "Never",
+      "When beyond scope or impact is high",
+      "Only to hide delays"
+    ],
+    "answer": 1,
+    "explanation": "When beyond scope or impact is high. Use the linked resource and practical exercise to reinforce this concept."
+  }
+}
