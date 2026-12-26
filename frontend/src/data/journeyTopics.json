@@ -1,0 +1,972 @@
+{
+  "frontend:web": [
+    "What happens when you open a website?",
+    "URLs, routes and HTTP status codes",
+    "HTML, CSS and JavaScript working together",
+    "Debug with browser developer tools",
+    "Switches and routers",
+    "WCAG principles",
+    "Worked application: Web foundations"
+  ],
+  "frontend:html-css": [
+    "Semantic HTML and usable forms",
+    "CSS cascade, spacing and typography",
+    "Flexbox, Grid and responsive layouts",
+    "Tailwind CSS utilities and responsive design",
+    "Transitions and reduced motion",
+    "Document structure and metadata",
+    "Headings, links and navigation",
+    "Images and responsive sources",
+    "Lists and data tables",
+    "Form controls and validation",
+    "Cascade, specificity and inheritance",
+    "Selectors and pseudo-classes",
+    "Units and sizing",
+    "Typography and readability",
+    "Display and positioning",
+    "Flex alignment and wrapping",
+    "Grid sizing and alignment",
+    "Mobile-first media queries",
+    "Overflow and resilient content",
+    "Custom properties and design tokens",
+    "Layering and focus",
+    "Transform and transition",
+    "Accessibility and reduced motion",
+    "Worked application: HTML & CSS"
+  ],
+  "frontend:javascript": [
+    "Values, variables and conditions",
+    "Arrays, objects and functions",
+    "DOM events and forms",
+    "Promises, async/await and errors",
+    "Modules, storage and maintainable code",
+    "Async control and error handling",
+    "Worked application: JavaScript fundamentals"
+  ],
+  "frontend:git": [
+    "Create meaningful commits",
+    "Branches, merges and collaboration",
+    "Remote repositories and safe commits",
+    "Versioned configuration",
+    "Worked application: Git & GitHub"
+  ],
+  "frontend:react": [
+    "Components, props and reusable UI",
+    "State, input and derived data",
+    "Effects, fetching and cleanup",
+    "Routes and shared application state",
+    "Advanced component design and performance",
+    "Dialogs and escape",
+    "Worked application: React & JavaScript"
+  ],
+  "frontend:apis": [
+    "REST resources and JSON",
+    "Search a real API and map the response",
+    "Loading, failure, empty and retry states",
+    "Authentication, CORS and environment variables",
+    "Authorization and negative tests",
+    "Worked application: API integration"
+  ],
+  "frontend:accessibility": [
+    "Keyboard, semantics and form feedback",
+    "Test logic and user journeys",
+    "Audit responsive performance and accessibility",
+    "Remediation verification",
+    "Worked application: Testing & accessibility"
+  ],
+  "frontend:deploy": [
+    "Production builds and environment configuration",
+    "Frontend release quality and maintainability",
+    "Capstone: build a complete learning feature",
+    "Artifacts and deployment gates",
+    "Worked application: Deployment & capstone"
+  ],
+  "backend:programming": [
+    "JavaScript for servers",
+    "Async control and error handling",
+    "Boundary values",
+    "Worked application: Programming foundations"
+  ],
+  "backend:http": [
+    "API resources, status codes and contracts",
+    "Inspect and test requests",
+    "Authorization and negative tests",
+    "Worked application: HTTP & REST"
+  ],
+  "backend:node": [
+    "Express routes and middleware",
+    "Validation and error boundaries",
+    "Tool boundaries",
+    "Worked application: Node.js & Express"
+  ],
+  "backend:database": [
+    "Design MongoDB documents",
+    "CRUD, ownership and indexes",
+    "Execution plans",
+    "Worked application: MongoDB & data modeling"
+  ],
+  "backend:auth": [
+    "Password handling and sessions",
+    "Authorization and input boundaries",
+    "Safe input and output",
+    "Worked application: Authentication & security"
+  ],
+  "backend:testing": [
+    "Unit and integration tests",
+    "Debugging APIs and operational errors",
+    "Test reports and gates",
+    "Worked application: API testing & debugging"
+  ],
+  "backend:release": [
+    "Environment configuration and health checks",
+    "Release a working API",
+    "Safe rollback",
+    "Worked application: Deployment & capstone"
+  ],
+  "data:spreadsheet": [
+    "Formulas and references",
+    "Pivot tables and reconciliation",
+    "Grain and aggregation",
+    "Worked application: Spreadsheet foundations"
+  ],
+  "data:sql": [
+    "Relational joins and filters",
+    "Grouped business metrics",
+    "Window calculations",
+    "Worked application: SQL & databases"
+  ],
+  "data:cleaning": [
+    "Missing data and duplicate records",
+    "Reproducible cleaning validation",
+    "Vectorized operations",
+    "Worked application: Data cleaning"
+  ],
+  "data:analysis": [
+    "Distributions and summary statistics",
+    "Comparison and causal limits",
+    "Cross-filtering and drilldowns",
+    "Worked application: Exploratory data analysis"
+  ],
+  "data:visualization": [
+    "Choosing charts and scales",
+    "Dashboard filters and accessible labels",
+    "Sampling and uncertainty",
+    "Worked application: Data visualization"
+  ],
+  "data:story": [
+    "Evidence-based narrative",
+    "Reproducible portfolio delivery",
+    "Documentation maintenance",
+    "Worked application: Communication & capstone"
+  ],
+  "design:research": [
+    "Research questions and recruiting",
+    "Qualitative observation and evidence",
+    "Recruitment and consent",
+    "Worked application: User research"
+  ],
+  "design:problem": [
+    "Problem statements and constraints",
+    "Success criteria and hypotheses",
+    "Experiment design",
+    "Worked application: Problem definition"
+  ],
+  "design:architecture": [
+    "Information hierarchy and navigation",
+    "Task flows and edge states",
+    "Motion and reflow",
+    "Worked application: Information architecture"
+  ],
+  "design:wireframe": [
+    "Wireframes and visual hierarchy",
+    "Reusable components and design tokens",
+    "WCAG principles",
+    "Worked application: Wireframes & visual design"
+  ],
+  "design:prototype": [
+    "Task-based prototypes",
+    "Usability analysis and iteration",
+    "Issue severity",
+    "Worked application: Prototyping & usability"
+  ],
+  "design:case-study": [
+    "Accessibility in design",
+    "Case study evidence and limitations",
+    "Documentation maintenance",
+    "Worked application: Accessibility & case study"
+  ],
+  "fullstack:web": [
+    "What happens when you open a website?",
+    "URLs, routes and HTTP status codes",
+    "HTML, CSS and JavaScript working together",
+    "Semantic HTML and usable forms",
+    "Flexbox, Grid and responsive layouts",
+    "Tailwind CSS utilities and responsive design",
+    "Values, variables and conditions",
+    "Arrays, objects and functions",
+    "Promises, async/await and errors",
+    "Accessibility and reduced motion",
+    "Worked application: Web and JavaScript"
+  ],
+  "fullstack:react": [
+    "Components, props and reusable UI",
+    "State, input and derived data",
+    "Effects, fetching and cleanup",
+    "Routes and shared application state",
+    "Advanced component design and performance",
+    "Loading, failure, empty and retry states",
+    "Synchronization and assertions",
+    "Worked application: React applications"
+  ],
+  "fullstack:api": [
+    "API resources, status codes and contracts",
+    "Inspect and test requests",
+    "Express routes and middleware",
+    "Validation and error boundaries",
+    "REST resources and JSON",
+    "Search a real API and map the response",
+    "Authorization and negative tests",
+    "Worked application: Express REST APIs"
+  ],
+  "fullstack:database": [
+    "Design MongoDB documents",
+    "CRUD, ownership and indexes",
+    "Password handling and sessions",
+    "Authorization and input boundaries",
+    "RPO and RTO",
+    "Worked application: MongoDB and security"
+  ],
+  "fullstack:release": [
+    "Remote repositories and safe commits",
+    "Keyboard, semantics and form feedback",
+    "Audit responsive performance and accessibility",
+    "Unit and integration tests",
+    "Debugging APIs and operational errors",
+    "Production builds and environment configuration",
+    "Frontend release quality and maintainability",
+    "Environment configuration and health checks",
+    "Release a working API",
+    "Safe rollback",
+    "Worked application: Testing and deployment"
+  ],
+  "mobile:mobile-ui": [
+    "Touch-friendly interface patterns",
+    "Mobile states and screen flow",
+    "Dialogs and escape",
+    "Worked application: Mobile UI fundamentals"
+  ],
+  "mobile:native": [
+    "React Native components",
+    "Lists and input state",
+    "Synchronization and assertions",
+    "Worked application: React Native basics"
+  ],
+  "mobile:navigation": [
+    "Stack navigation and route parameters",
+    "Shared state and persistence boundaries",
+    "Authorization and negative tests",
+    "Worked application: Navigation & state"
+  ],
+  "mobile:offline": [
+    "Local data and restore",
+    "Synchronization and conflict handling",
+    "Boundary values",
+    "Worked application: Offline data"
+  ],
+  "mobile:quality": [
+    "Device and accessibility testing",
+    "Release readiness",
+    "Safe rollback",
+    "Worked application: Device testing & release"
+  ],
+  "java:core": [
+    "Types, methods and collections",
+    "Control flow and exception handling",
+    "Boundary values",
+    "Worked application: Java fundamentals"
+  ],
+  "java:oop": [
+    "Encapsulation and responsibility",
+    "Interfaces, composition and polymorphism",
+    "Async control and error handling",
+    "Worked application: Object-oriented design"
+  ],
+  "java:testing": [
+    "Unit tests and boundaries",
+    "Dependency isolation and regression tests",
+    "Authorization and negative tests",
+    "Worked application: Unit tests"
+  ],
+  "java:spring": [
+    "REST controllers and DTOs",
+    "Service validation and errors",
+    "Transactions and integrity",
+    "Worked application: Spring REST"
+  ],
+  "java:sql": [
+    "Relational schema and persistence",
+    "Transactions and query behavior",
+    "Artifacts and deployment gates",
+    "Worked application: Persistence & SQL"
+  ],
+  "python:language": [
+    "Python data structures and control flow",
+    "CSV input and exceptions",
+    "Boundary values",
+    "Worked application: Python foundations"
+  ],
+  "python:automation": [
+    "Safe filesystem workflows",
+    "Metadata extraction and logging",
+    "Async control and error handling",
+    "Worked application: Files and automation"
+  ],
+  "python:testing": [
+    "pytest cases and fixtures",
+    "Packaging and reproducible environments",
+    "Authorization and negative tests",
+    "Worked application: Testing & packaging"
+  ],
+  "python:api": [
+    "FastAPI routes and request schemas",
+    "Asynchronous endpoints and error handling",
+    "Transactions and integrity",
+    "Worked application: FastAPI"
+  ],
+  "python:database": [
+    "SQLite tables and parameterized queries",
+    "Transactions and unique constraints",
+    "Test reports and gates",
+    "Worked application: SQL persistence"
+  ],
+  "dotnet:csharp": [
+    "C# types, classes and properties",
+    "Collections and nullable values",
+    "Boundary values",
+    "Worked application: C# foundations"
+  ],
+  "dotnet:linq": [
+    "Filtering and projection",
+    "Grouping and aggregation",
+    "Async control and error handling",
+    "Worked application: Collections and LINQ"
+  ],
+  "dotnet:asp": [
+    "ASP.NET Core route contracts",
+    "Dependency injection and access rules",
+    "Authorization and negative tests",
+    "Worked application: ASP.NET Core APIs"
+  ],
+  "dotnet:ef": [
+    "Entity modeling and migrations",
+    "Query behavior and change tracking",
+    "Transactions and integrity",
+    "Worked application: Entity Framework Core"
+  ],
+  "dotnet:tests": [
+    "Unit and integration verification",
+    "Publishing and operational readiness",
+    "Artifacts and deployment gates",
+    "Worked application: Testing & publish"
+  ],
+  "game:design": [
+    "Core loops",
+    "Difficulty and pacing",
+    "Experiment design",
+    "Worked application: Game design foundations"
+  ],
+  "game:engine": [
+    "Scenes and nodes",
+    "Signals and composition",
+    "Memory and timing",
+    "Worked application: Godot scenes and nodes"
+  ],
+  "game:input": [
+    "Frame-independent movement",
+    "Collision and input states",
+    "Boundary values",
+    "Worked application: Input and movement"
+  ],
+  "game:ui": [
+    "HUD feedback",
+    "Input accessibility",
+    "Dialogs and escape",
+    "Worked application: Game UI and accessibility"
+  ],
+  "game:release": [
+    "Playtest observation",
+    "Export and release checks",
+    "Severity and priority",
+    "Worked application: Playtesting & export"
+  ],
+  "datascience:python": [
+    "Tabular loading",
+    "Vectorized operations",
+    "Incremental loads",
+    "Worked application: Python data workflow"
+  ],
+  "datascience:statistics": [
+    "Distributions and spread",
+    "Sampling and uncertainty",
+    "Pivot tables and reconciliation",
+    "Worked application: Statistics and probability"
+  ],
+  "datascience:visual": [
+    "Choosing visual encodings",
+    "Exploration and outliers",
+    "Cross-filtering and drilldowns",
+    "Worked application: Exploratory visualization"
+  ],
+  "datascience:models": [
+    "Train-validation-test split",
+    "Metrics and baselines",
+    "Experiment and tuning",
+    "Worked application: Model evaluation"
+  ],
+  "datascience:report": [
+    "Reproducible notebooks",
+    "Communicating caveats",
+    "Access and sharing",
+    "Worked application: Reproducible communication"
+  ],
+  "dataengineer:sql": [
+    "Joins and grain",
+    "Window calculations",
+    "Join validation",
+    "Worked application: Relational SQL"
+  ],
+  "dataengineer:python": [
+    "Reliable ingestion",
+    "Incremental loads",
+    "Lineage and freshness",
+    "Worked application: Python ingestion"
+  ],
+  "dataengineer:transform": [
+    "Staging and curated layers",
+    "Deduplication and late events",
+    "Measure context",
+    "Worked application: Data transformations"
+  ],
+  "dataengineer:orchestration": [
+    "DAG dependencies",
+    "Retries and backfills",
+    "Artifacts and deployment gates",
+    "Worked application: Pipeline orchestration"
+  ],
+  "dataengineer:quality": [
+    "Data contracts and assertions",
+    "Lineage and freshness",
+    "Access and sharing",
+    "Worked application: Quality and reliability"
+  ],
+  "ml:data": [
+    "Feature preprocessing",
+    "Class imbalance",
+    "Vectorized operations",
+    "Worked application: Data preprocessing"
+  ],
+  "ml:model": [
+    "Generalization and regularization",
+    "Experiment and tuning",
+    "Metrics and baselines",
+    "Worked application: Model training"
+  ],
+  "ml:deep": [
+    "Neurons and activation",
+    "Training dynamics",
+    "Experiment and tuning",
+    "Worked application: Neural network basics"
+  ],
+  "ml:serve": [
+    "Inference contracts",
+    "Latency and batch prediction",
+    "Authorization and negative tests",
+    "Worked application: Inference API"
+  ],
+  "ml:monitor": [
+    "Drift and feedback",
+    "Model versioning",
+    "Alert quality",
+    "Worked application: Monitoring and reproducibility"
+  ],
+  "ai:llm": [
+    "Tokens and context",
+    "Capabilities and limitations",
+    "Bias and human review",
+    "Worked application: Language model fundamentals"
+  ],
+  "ai:prompt": [
+    "Structured instructions",
+    "Evaluating prompts",
+    "Boundary values",
+    "Worked application: Prompt design & evaluation"
+  ],
+  "ai:retrieval": [
+    "Embeddings and similarity",
+    "Chunking and grounding",
+    "Documentation types",
+    "Worked application: Retrieval and embeddings"
+  ],
+  "ai:integration": [
+    "Validation and error handling",
+    "Tool boundaries",
+    "Authorization and negative tests",
+    "Worked application: Application integration"
+  ],
+  "ai:responsible": [
+    "Privacy and dataset selection",
+    "Bias and human review",
+    "Defense in depth",
+    "Worked application: Responsible AI and quality"
+  ],
+  "bi:data": [
+    "Metric definitions",
+    "Grain and aggregation",
+    "Sampling and uncertainty",
+    "Worked application: Business metrics"
+  ],
+  "bi:sql": [
+    "Grouped reporting",
+    "Join validation",
+    "Window calculations",
+    "Worked application: SQL queries"
+  ],
+  "bi:model": [
+    "Star schema",
+    "Measure context",
+    "Transactions and integrity",
+    "Worked application: Dimensional data models"
+  ],
+  "bi:reports": [
+    "Task-driven dashboards",
+    "Cross-filtering and drilldowns",
+    "Motion and reflow",
+    "Worked application: Report design and measures"
+  ],
+  "bi:quality": [
+    "Reconciliation",
+    "Access and sharing",
+    "Lineage and freshness",
+    "Worked application: Data quality and sharing"
+  ],
+  "cloud:linux": [
+    "Processes and files",
+    "DNS and network flow",
+    "Switches and routers",
+    "Worked application: Linux and networking"
+  ],
+  "cloud:fundamentals": [
+    "Service models",
+    "Regions and availability",
+    "Capacity headroom",
+    "Worked application: Cloud foundations"
+  ],
+  "cloud:identity": [
+    "Least privilege policies",
+    "Credentials and rotation",
+    "OS permissions",
+    "Worked application: Identity and permissions"
+  ],
+  "cloud:deploy": [
+    "Declarative infrastructure",
+    "State and environment separation",
+    "Artifacts and deployment gates",
+    "Worked application: Infrastructure as code"
+  ],
+  "cloud:operations": [
+    "Monitoring and alarms",
+    "Cost controls",
+    "Alert quality",
+    "Worked application: Monitoring and costs"
+  ],
+  "devops:linux": [
+    "Shell automation",
+    "Versioned configuration",
+    "DNS and network flow",
+    "Worked application: Linux, shell and Git"
+  ],
+  "devops:containers": [
+    "Images and containers",
+    "Storage and configuration",
+    "Credentials and rotation",
+    "Worked application: Docker"
+  ],
+  "devops:ci": [
+    "Build and test stages",
+    "Artifacts and deployment gates",
+    "Test reports and gates",
+    "Worked application: CI pipelines"
+  ],
+  "devops:kubernetes": [
+    "Pods, deployments and services",
+    "Readiness and rollout",
+    "Switches and routers",
+    "Worked application: Kubernetes basics"
+  ],
+  "devops:release": [
+    "Observability signals",
+    "Safe rollback",
+    "Blameless analysis",
+    "Worked application: Observability and rollback"
+  ],
+  "sre:foundations": [
+    "SLIs and SLOs",
+    "Error budgets",
+    "Cost controls",
+    "Worked application: Reliability principles"
+  ],
+  "sre:monitoring": [
+    "Golden signals",
+    "Alert quality",
+    "Safe rollback",
+    "Worked application: Metrics and telemetry"
+  ],
+  "sre:incident": [
+    "Roles and communication",
+    "Blameless analysis",
+    "Handoff and resolution",
+    "Worked application: Incident response"
+  ],
+  "sre:capacity": [
+    "Load and bottlenecks",
+    "Capacity headroom",
+    "Latency and loss",
+    "Worked application: Capacity and load"
+  ],
+  "sre:automation": [
+    "Removing toil",
+    "Resilience experiments",
+    "Versioned configuration",
+    "Worked application: Automation and resilience"
+  ],
+  "cyber:network": [
+    "Protocol and trust boundaries",
+    "OS permissions",
+    "Encrypted communication",
+    "Worked application: Networking and operating systems"
+  ],
+  "cyber:risk": [
+    "Asset threat and vulnerability",
+    "Defense in depth",
+    "Risks and assumptions",
+    "Worked application: Security and risk fundamentals"
+  ],
+  "cyber:web": [
+    "Authentication and authorization",
+    "Safe input and output",
+    "Authorization and negative tests",
+    "Worked application: Secure web fundamentals"
+  ],
+  "cyber:logs": [
+    "Security event records",
+    "Detection and triage",
+    "Alert quality",
+    "Worked application: Logging and monitoring"
+  ],
+  "cyber:response": [
+    "Incident preparedness",
+    "Recovery validation",
+    "RPO and RTO",
+    "Worked application: Incident preparation"
+  ],
+  "qa:testdesign": [
+    "Equivalence partitions",
+    "Boundary values",
+    "Acceptance scenarios",
+    "Worked application: Test design"
+  ],
+  "qa:api": [
+    "Contract testing",
+    "Authorization and negative tests",
+    "Safe input and output",
+    "Worked application: API testing"
+  ],
+  "qa:ui": [
+    "Reliable selectors",
+    "Synchronization and assertions",
+    "Dialogs and escape",
+    "Worked application: Browser automation"
+  ],
+  "qa:ci": [
+    "Repeatable test environment",
+    "Test reports and gates",
+    "Artifacts and deployment gates",
+    "Worked application: Continuous testing"
+  ],
+  "qa:defects": [
+    "Bug reproduction",
+    "Severity and priority",
+    "Reproduction and hypothesis",
+    "Worked application: Defect reporting"
+  ],
+  "dba:sql": [
+    "Keys and constraints",
+    "Transactions and integrity",
+    "Window calculations",
+    "Worked application: SQL and schema design"
+  ],
+  "dba:admin": [
+    "Roles and privileges",
+    "Configuration and connections",
+    "Credentials and rotation",
+    "Worked application: Database configuration"
+  ],
+  "dba:query": [
+    "Indexes and tradeoffs",
+    "Execution plans",
+    "Window calculations",
+    "Worked application: Indexing and query plans"
+  ],
+  "dba:backup": [
+    "Backup and restore",
+    "RPO and RTO",
+    "Blameless analysis",
+    "Worked application: Backup and restore"
+  ],
+  "dba:monitor": [
+    "Slow queries and waits",
+    "Capacity and maintenance",
+    "Capacity headroom",
+    "Worked application: Database monitoring"
+  ],
+  "network:basics": [
+    "Network layers",
+    "Switches and routers",
+    "DNS and network flow",
+    "Worked application: Network fundamentals"
+  ],
+  "network:address": [
+    "IPv4 subnet masks",
+    "DHCP and static addressing",
+    "VLAN segmentation",
+    "Worked application: IP addressing and subnetting"
+  ],
+  "network:routing": [
+    "Routing tables",
+    "VLAN segmentation",
+    "Encrypted communication",
+    "Worked application: Routing and switching"
+  ],
+  "network:security": [
+    "Firewall policy",
+    "Encrypted communication",
+    "Defense in depth",
+    "Worked application: Network security basics"
+  ],
+  "network:troubleshoot": [
+    "Systematic isolation",
+    "Latency and loss",
+    "Service reachability",
+    "Worked application: Monitoring and troubleshooting"
+  ],
+  "product:discovery": [
+    "Problem interviews",
+    "Problem framing",
+    "Observation and note-taking",
+    "Worked application: Problem discovery"
+  ],
+  "product:strategy": [
+    "Outcome and positioning",
+    "Risks and assumptions",
+    "Clarifying requirements",
+    "Worked application: Product strategy"
+  ],
+  "product:prioritization": [
+    "Impact and effort",
+    "MVP scope",
+    "Change impact",
+    "Worked application: Prioritization"
+  ],
+  "product:prototype": [
+    "Fidelity choices",
+    "Experiment design",
+    "Issue severity",
+    "Worked application: Prototype validation"
+  ],
+  "product:measurement": [
+    "Outcome metrics",
+    "Guardrails and interpretation",
+    "Grain and aggregation",
+    "Worked application: Product outcomes"
+  ],
+  "business:elicitation": [
+    "Stakeholder discovery",
+    "Clarifying requirements",
+    "Observation and note-taking",
+    "Worked application: Requirements elicitation"
+  ],
+  "business:process": [
+    "Current-state mapping",
+    "Future-state improvements",
+    "Problem framing",
+    "Worked application: Process mapping"
+  ],
+  "business:analysis": [
+    "Business rules",
+    "Data definitions",
+    "Grain and aggregation",
+    "Worked application: Data and business rules"
+  ],
+  "business:backlog": [
+    "User stories",
+    "Acceptance scenarios",
+    "Boundary values",
+    "Worked application: User stories and acceptance"
+  ],
+  "business:traceability": [
+    "Requirements traceability",
+    "Change impact",
+    "Severity and priority",
+    "Worked application: Validation and change"
+  ],
+  "uxresearch:methods": [
+    "Research questions",
+    "Recruitment and consent",
+    "Problem framing",
+    "Worked application: Research planning"
+  ],
+  "uxresearch:interviews": [
+    "Neutral questions",
+    "Observation and note-taking",
+    "Problem framing",
+    "Worked application: Interviews and observation"
+  ],
+  "uxresearch:usability": [
+    "Task-based testing",
+    "Issue severity",
+    "Remediation verification",
+    "Worked application: Usability testing"
+  ],
+  "uxresearch:synthesis": [
+    "Affinity grouping",
+    "Triangulation",
+    "Communicating caveats",
+    "Worked application: Synthesis and evidence"
+  ],
+  "uxresearch:report": [
+    "Evidence-based recommendations",
+    "Responsible communication",
+    "Terminology and examples",
+    "Worked application: Research communication"
+  ],
+  "accessibility:principles": [
+    "Accessible interaction",
+    "WCAG principles",
+    "Issue severity",
+    "Worked application: Accessibility fundamentals"
+  ],
+  "accessibility:semantics": [
+    "Landmarks and headings",
+    "Names and form errors",
+    "Accessibility and reduced motion",
+    "Worked application: Semantic HTML and forms"
+  ],
+  "accessibility:keyboard": [
+    "Focus order",
+    "Dialogs and escape",
+    "Synchronization and assertions",
+    "Worked application: Keyboard and focus"
+  ],
+  "accessibility:visual": [
+    "Contrast and non-color cues",
+    "Motion and reflow",
+    "Accessibility and reduced motion",
+    "Worked application: Contrast and motion"
+  ],
+  "accessibility:audit": [
+    "Mixed evaluation methods",
+    "Remediation verification",
+    "Severity and priority",
+    "Worked application: Accessibility evaluation"
+  ],
+  "writer:audience": [
+    "Audience and tasks",
+    "Documentation types",
+    "Problem framing",
+    "Worked application: Audience and documentation goals"
+  ],
+  "writer:clarity": [
+    "Procedural writing",
+    "Terminology and examples",
+    "Clarifying requirements",
+    "Worked application: Clear technical prose"
+  ],
+  "writer:docs": [
+    "Version control for docs",
+    "Link and build checks",
+    "Artifacts and deployment gates",
+    "Worked application: Docs as code"
+  ],
+  "writer:api": [
+    "Endpoint reference",
+    "Executable examples",
+    "Authorization and negative tests",
+    "Worked application: API documentation"
+  ],
+  "writer:review": [
+    "Task testing",
+    "Documentation maintenance",
+    "Issue severity",
+    "Worked application: Testing and maintenance"
+  ],
+  "embedded:electronics": [
+    "Voltage and digital signals",
+    "Sensors and sampling",
+    "Offline buffering",
+    "Worked application: Device fundamentals"
+  ],
+  "embedded:programming": [
+    "State machines",
+    "Memory and timing",
+    "Boundary values",
+    "Worked application: Embedded C/C++"
+  ],
+  "embedded:protocol": [
+    "Serial communication",
+    "I2C and SPI concepts",
+    "Switches and routers",
+    "Worked application: Device communication"
+  ],
+  "embedded:edge": [
+    "Local filtering",
+    "Offline buffering",
+    "Lineage and freshness",
+    "Worked application: Edge data handling"
+  ],
+  "embedded:quality": [
+    "Hardware-independent testing",
+    "Device update and security",
+    "Defense in depth",
+    "Worked application: Device testing and security"
+  ],
+  "support:systems": [
+    "Operating system basics",
+    "Accounts and permissions",
+    "DNS and network flow",
+    "Worked application: Systems fundamentals"
+  ],
+  "support:network": [
+    "Connectivity layers",
+    "Service reachability",
+    "Latency and loss",
+    "Worked application: Connectivity troubleshooting"
+  ],
+  "support:logs": [
+    "Reading error logs",
+    "Reproduction and hypothesis",
+    "Alert quality",
+    "Worked application: Logs and error diagnosis"
+  ],
+  "support:support": [
+    "Effective ticket communication",
+    "Knowledge base articles",
+    "Terminology and examples",
+    "Worked application: Support communication"
+  ],
+  "support:escalation": [
+    "Impact and urgency",
+    "Handoff and resolution",
+    "Blameless analysis",
+    "Worked application: Incident and escalation"
+  ]
+}

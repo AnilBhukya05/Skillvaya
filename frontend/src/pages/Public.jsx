@@ -1,6 +1,6 @@
 import HowItWorksPreview from "../components/HowItWorksPreview";
 import HomeHero from "../components/HomeHero";
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState, lazy, Suspense } from "react";
 import {
   Link,
   useNavigate,
@@ -59,6 +59,8 @@ import {
   StaggerItem,
   ProgressBar,
 } from "../components/Motion";
+
+const JourneyMap = lazy(() => import("../components/JourneyMap"));
 
 const featured = ["frontend", "data", "design", "cloud"];
 const ease = [0.21, 0.7, 0.26, 1];
@@ -704,9 +706,7 @@ export function Explore() {
 export function PublicRoadmap() {
   const { slug } = useParams(),
     role = roleById(slug),
-    [open, setOpen] = useState(null),
-    [hours, setHours] = useState(8),
-    reduce = useReducedMotion();
+    [hours, setHours] = useState(8);
   if (!role)
     return (
       <div className={container + " py-16"}>
@@ -761,86 +761,10 @@ export function PublicRoadmap() {
             </div>
           </div>
         </Reveal>
-        <div className="grid lg:grid-cols-[minmax(0,1.6fr)_minmax(0,.8fr)] gap-6 mt-8">
-          <section>
-            <Heading title="Your learning sequence">
-              Open a milestone to see its learning outcome and resource.
-            </Heading>
-            <div className="relative space-y-3">
-              <div className="absolute left-[21px] top-7 bottom-7 w-px bg-brand/25" />
-              {role.modules.map((m, i) => (
-                <motion.div
-                  key={m.id}
-                  initial={reduce ? false : { opacity: 0, x: -10 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true, amount: 0.15 }}
-                  transition={{
-                    duration: 0.35,
-                    delay: Math.min(i * 0.045, 0.2),
-                  }}
-                  className="flex gap-3 items-start"
-                >
-                  <div className="relative shrink-0 w-11 h-11 grid place-items-center rounded-full border border-brand/25 bg-white text-brand font-bold text-sm z-10">
-                    {i + 1}
-                  </div>
-                  <div className="flex-1 rounded-xl border border-line bg-white">
-                    <button
-                      onClick={() => setOpen(open === m.id ? null : m.id)}
-                      aria-expanded={open === m.id}
-                      className="w-full flex justify-between text-left items-center gap-3 p-4"
-                    >
-                      <div>
-                        <h3 className="font-bold text-sm sm:text-base">
-                          {m.name}
-                        </h3>
-                        <p className="text-xs text-muted mt-1">
-                          {m.hours} hours
-                        </p>
-                      </div>
-                      <ChevronDown
-                        size={19}
-                        className={
-                          "text-brand shrink-0 transition-transform " +
-                          (open === m.id ? "rotate-180" : "")
-                        }
-                      />
-                    </button>
-                    <AnimatePresence>
-                      {open === m.id && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          className="overflow-hidden"
-                        >
-                          <div className="border-t border-line px-4 py-4 text-sm text-muted space-y-3">
-                            <p>{m.objective}</p>
-                            <p>
-                              <span className="font-bold text-ink">
-                                Try it:
-                              </span>{" "}
-                              {m.exercise}
-                            </p>
-                            <a
-                              href={m.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="font-bold text-brand inline-flex gap-1 items-center"
-                            >
-                              {m.resource}
-                              <ExternalLink size={14} />
-                            </a>
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </section>
+        <div className="mt-8"><Suspense fallback={<div className={panel+" text-muted text-sm"}>Loading learning journey…</div>}><JourneyMap key={role.id} role={role} /></Suspense></div>
+        <div className="mt-8">
           <aside className="space-y-5">
-            <div className={panel + " lg:sticky lg:top-28"}>
+            <div className={panel}>
               <h2 className="font-bold text-lg">Try your weekly schedule</h2>
               <p className="text-sm text-muted mt-2">
                 A planning estimate, based on the curriculum hours.

@@ -7,7 +7,7 @@ export const quizzes = quizRaw;
 export const LIVE = import.meta.env.VITE_DEMO_MODE !== "true";
 export const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || "/api",
-  timeout: 12000,
+  timeout: 120000,
 });
 api.interceptors.request.use((c) => {
   const token = sessionStorage.getItem("sv-token");
@@ -155,13 +155,20 @@ const status = async (id, status) => {
   const saveProject = async (id, record) => {
     try {
       requireProfile();
-      if (record.url && !/^https?:\/\//i.test(record.url))
-        throw new Error("Enter a valid http or https project link.");
-      if (LIVE) await api.put("/projects/" + id, record);
-      setState((s) => ({ ...s, projects: { ...s.projects, [id]: record } }));
+      for (const value of [record.url, record.repoUrl, record.liveUrl]) {
+        if (!value) continue;
+        const parsed = new URL(value);
+        if (!["http:", "https:"].includes(parsed.protocol) || parsed.username || parsed.password)
+          throw new Error("Enter a valid HTTP or HTTPS project link without credentials.");
+      }
+      const result = LIVE ? await api.put("/projects/" + id, record) : null;
+      const saved = result?.data?.project || record;
+      setState((s) => ({ ...s, projects: { ...s.projects, [id]: { ...s.projects[id], ...saved } } }));
       notify("Project progress saved.");
+      return true;
     } catch (e) {
       notify(errorText(e));
+      return false;
     }
   };
   const saveCheck = async (id, score) => {

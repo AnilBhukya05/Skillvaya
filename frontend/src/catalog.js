@@ -1,5 +1,6 @@
 import raw from "./data/catalog.json";
-export const ROLES = raw;
+import guides from "./data/projectGuides.json";
+export const ROLES = raw.map((role) => ({ ...role, projects: guides[role.id] || role.projects }));
 export const roleById = (id) => ROLES.find((role) => role.id === id);
 export const duration = (role) =>
   role.modules.reduce((sum, module) => sum + module.hours, 0);

@@ -1,8 +1,6 @@
-import { useMemo, useState, useEffect } from "react";
+import { useState, useEffect, lazy, Suspense } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
-import { ReactFlow, Background, Controls, Position } from "@xyflow/react";
-import "@xyflow/react/dist/style.css";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -15,7 +13,6 @@ import {
   Layers,
   Route,
   BookOpen,
-  Target,
   FolderKanban,
   ChevronRight,
   ClipboardCheck,
@@ -44,6 +41,10 @@ import {
   Stagger,
   StaggerItem,
 } from "../components/Motion";
+
+import GuidedProjects from "../components/GuidedProjects";
+
+const JourneyMap = lazy(() => import("../components/JourneyMap"));
 
 function usePlan() {
   const app = useApp(),
@@ -285,91 +286,9 @@ export function Dashboard() {
     </>
   );
 }
-function RoadmapMap({ plan, role }) {
-  const navigate = useNavigate();
-  const nodes = useMemo(
-    () =>
-      plan.steps.map((s, i) => {
-        const m = role.modules.find((m) => m.id === s.id),
-          col = Math.floor(i / 2) % 2 === 0 ? i % 2 : 1 - (i % 2);
-        return {
-          id: s.id,
-          position: { x: col * 315, y: Math.floor(i / 2) * 118 },
-          data: {
-            label: (
-              <div className="p-2 text-left">
-                <p className="text-[11px] text-muted mb-1">
-                  Step {i + 1} · {s.effort}h
-                </p>
-                <p className="font-bold text-sm">{m?.name || s.id}</p>
-                <div className="mt-2">
-                  <Status value={statusOf(plan, s)} />
-                </div>
-              </div>
-            ),
-          },
-          sourcePosition:
-            i % 2 === 0
-              ? col === 0
-                ? Position.Right
-                : Position.Left
-              : Position.Bottom,
-          targetPosition:
-            i % 2 === 0
-              ? Position.Top
-              : col === 0
-                ? Position.Right
-                : Position.Left,
-          draggable: false,
-          style: {
-            width: 260,
-            background: s.status === "completed" ? "#e7f3ed" : "white",
-            border:
-              s.status === "completed"
-                ? "1px solid #70cba8"
-                : "1px solid #dbe6df",
-            borderRadius: 12,
-            boxShadow: "0 3px 8px rgba(24,58,49,.05)",
-          },
-        };
-      }),
-    [plan, role],
-  );
-  const edges = useMemo(
-    () =>
-      plan.steps.flatMap((s) =>
-        s.prerequisites.map((p) => ({
-          id: p + "-" + s.id,
-          source: p,
-          target: s.id,
-          type: "smoothstep",
-          animated: s.status === "in-progress",
-          style: { stroke: "#7ebba7", strokeWidth: 2 },
-        })),
-      ),
-    [plan],
-  );
-  return (
-    <div className="rounded-2xl border border-line h-[440px] sm:h-[540px] overflow-hidden bg-[#f6faf7]">
-      <ReactFlow
-        nodes={nodes}
-        edges={edges}
-        nodesConnectable={false}
-        fitView
-        fitViewOptions={{ padding: 0.2, maxZoom: 1 }}
-        minZoom={0.2}
-        maxZoom={1.8}
-        onNodeClick={(_, node) => navigate("/app/roadmap/module/" + node.id)}
-      >
-        <Background color="#d0e0d7" gap={22} />
-        <Controls showInteractive={false} />
-      </ReactFlow>
-    </div>
-  );
-}
 export function Roadmap() {
   const { plan, role, progress } = usePlan(),
-    [view, setView] = useState("list"),
+    [view, setView] = useState("map"),
     [filter, setFilter] = useState("all");
   if (!plan || !role) return <NoPlan />;
   const list = plan.steps.filter(
@@ -414,8 +333,8 @@ export function Roadmap() {
       <div className="flex justify-between gap-3 flex-wrap mb-5">
         <div className="flex border border-line rounded-lg p-1 bg-white">
           {[
+            ["map", Route, "Learning journey"],
             ["list", Layers, "List"],
-            ["map", Route, "Interactive map"],
           ].map(([v, Icon, t]) => (
             <button
               key={v}
@@ -448,13 +367,7 @@ export function Roadmap() {
         )}
       </div>
       {view === "map" ? (
-        <>
-          <RoadmapMap plan={plan} role={role} />
-          <p className="text-xs text-muted mt-3">
-            Select a node to open a module. Drag the canvas and use zoom
-            controls to explore.
-          </p>
-        </>
+        <Suspense fallback={<div className={panel + " text-muted text-sm"}>Loading your learning journey…</div>}><JourneyMap key={role.id} plan={plan} role={role} /></Suspense>
       ) : (
         <div className="space-y-3">
           {list.map((s) => (
@@ -796,84 +709,10 @@ export function Assessment() {
     </>
   );
 }
-function ProjectCard({ role, project }) {
-  const { state, saveProject } = useApp(),
-    id = role.id + ":" + project.id,
-    data = state.projects[id] || { status: "not-started", url: "" };
-  const [url, setUrl] = useState(data.url),
-    [status, setStatus] = useState(data.status);
-  return (
-    <section className={panel + " flex flex-col"}>
-      <div className="flex justify-between items-start gap-3">
-        <div>
-          <p className="text-xs text-brand font-bold">{project.difficulty}</p>
-          <h2 className="mt-2 font-bold text-xl">{project.name}</h2>
-        </div>
-        <Target size={23} className="text-brand shrink-0" />
-      </div>
-      <p className="text-muted text-sm leading-relaxed mt-3">
-        {project.description}
-      </p>
-      <ul className="mt-5 space-y-3">
-        {project.criteria.map((c) => (
-          <li key={c} className="flex gap-2 text-sm text-muted">
-            <CheckCircle2 size={17} className="text-brand shrink-0" />
-            {c}
-          </li>
-        ))}
-      </ul>
-      <form
-        className="mt-auto pt-6 space-y-3"
-        onSubmit={(e) => {
-          e.preventDefault();
-          saveProject(id, { status, url });
-        }}
-      >
-        <label className="block text-xs font-bold">
-          Project status
-          <select
-            className={field + " mt-2"}
-            value={status}
-            onChange={(e) => setStatus(e.target.value)}
-          >
-            <option value="not-started">Not started</option>
-            <option value="in-progress">In progress</option>
-            <option value="completed">Completed</option>
-          </select>
-        </label>
-        <label className="block text-xs font-bold">
-          Portfolio or project URL (optional)
-          <input
-            value={url}
-            onChange={(e) => setUrl(e.target.value)}
-            type="url"
-            className={field + " mt-2"}
-            placeholder="https://github.com/…"
-          />
-        </label>
-        <Btn type="submit" className="w-full">
-          Save project progress
-        </Btn>
-      </form>
-    </section>
-  );
-}
 export function Projects() {
   const { role } = usePlan();
   if (!role) return <NoPlan />;
-  return (
-    <>
-      <Heading title="Practice with real projects">
-        Build original evidence of your learning. These are project briefs, not
-        completed sample work.
-      </Heading>
-      <div className="grid xl:grid-cols-2 gap-5">
-        {role.projects.map((p) => (
-          <ProjectCard key={p.id} role={role} project={p} />
-        ))}
-      </div>
-    </>
-  );
+  return <GuidedProjects key={role.id} role={role} />;
 }
 export function Progress() {
   const { state, plan, role, progress } = usePlan();

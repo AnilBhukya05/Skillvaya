@@ -885,7 +885,7 @@ export function AppLayout() {
     <div className="min-h-screen bg-canvas lg:grid lg:grid-cols-[245px_minmax(0,1fr)]">
       <aside
         className={
-          "fixed inset-y-0 left-0 z-50 w-[245px] flex-col bg-white border-r border-line px-4 py-2 lg:sticky lg:top-0 lg:h-screen lg:flex " +
+          "fixed inset-y-0 left-0 z-50 w-[245px] flex-col overflow-y-auto bg-white border-r border-line px-4 py-2 lg:sticky lg:top-0 lg:h-screen lg:flex " +
           (open ? "flex" : "hidden")
         }
       >

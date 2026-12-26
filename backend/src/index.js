@@ -9,11 +9,14 @@ import dotenv from "dotenv";
 import fs from "node:fs";
 import { learningRouter } from "./learning.js";
 import { createPlan, changeStatus, progressOf } from "../data/planner.mjs";
+import { projectRecord, projectUpdate } from "./project-progress.js";
 import { feedbackRouter } from "./feedback.js";
 dotenv.config();
-const catalog = JSON.parse(
+const rawCatalog = JSON.parse(
   fs.readFileSync(new URL("../data/catalog.json", import.meta.url), "utf8"),
 );
+const projectGuides = JSON.parse(fs.readFileSync(new URL("../data/projectGuides.json", import.meta.url), "utf8"));
+const catalog = rawCatalog.map((role) => ({ ...role, projects: projectGuides[role.id] || role.projects }));
 const findRole = (id) => catalog.find((r) => r.id === id);
 const quizzes = JSON.parse(
   fs.readFileSync(new URL("../data/practice.json", import.meta.url), "utf8"),
@@ -32,7 +35,7 @@ app.set("trust proxy", 1);
 app.use(helmet());
 const origins = (process.env.CLIENT_ORIGIN || "http://localhost:5173")
   .split(",")
-  .map((x) => x.trim());
+  .map((x) => x.trim().replace(/\/+$/, ""));
 app.use(
   cors({
     origin(origin, cb) {
@@ -119,6 +122,9 @@ const projectSchema = new Schema(
     projectId: String,
     status: { type: String, enum: ["not-started", "in-progress", "completed"] },
     url: { type: String, maxlength: 2000 },
+    repoUrl: { type: String, maxlength: 2000 },
+    liveUrl: { type: String, maxlength: 2000 },
+    completedSteps: { type: [String], default: undefined },
   },
   { timestamps: true },
 );
@@ -192,8 +198,7 @@ const validPassword = (p) =>
   Buffer.byteLength(p) <= 72;
 const validResource = (id) =>
   catalog.some((r) => r.modules.some((m) => r.id + ":" + m.id === id));
-const validProject = (id) =>
-  catalog.some((r) => r.projects.some((p) => r.id + ":" + p.id === id));
+const findProject = (id) => catalog.flatMap((r) => r.projects.map((p) => ({ ...p, key: r.id + ":" + p.id }))).find((p) => p.key === id);
 const authLimiter = rateLimit({
   windowMs: 15 * 60000,
   limit: 25,
@@ -218,7 +223,7 @@ async function accountState(id) {
     projects: Object.fromEntries(
       projects.map((p) => [
         p.projectId,
-        { status: p.status, url: p.url || "" },
+        projectRecord(p),
       ]),
     ),
     checks: Object.fromEntries(checks.map((c) => [c.moduleId, c.score])),
@@ -339,6 +344,8 @@ app.delete(
       Project.deleteMany({ userId: req.userId }),
       Check.deleteMany({ userId: req.userId }),
       Practice.deleteMany({ userId: req.userId }),
+      // Remove any legacy Career Insights results only when their owner deletes their account.
+      mongoose.connection.collection("careerdiagnostics").deleteMany({ userId: new mongoose.Types.ObjectId(req.userId) }),
     ]);
     await User.deleteOne({ _id: req.userId });
     res.json({ ok: true });
@@ -448,30 +455,18 @@ app.put(
   "/api/projects/:id",
   auth,
   wrap(async (req, res) => {
-    const { status, url = "" } = req.body;
-    if (
-      !validProject(req.params.id) ||
-      !["not-started", "in-progress", "completed"].includes(status) ||
-      typeof url !== "string" ||
-      url.length > 2000
-    )
-      throw fail(400, "Invalid project details.");
-    if (url) {
-      let u;
-      try {
-        u = new URL(url);
-      } catch {
-        throw fail(400, "Enter a valid project URL.");
-      }
-      if (!["https:", "http:"].includes(u.protocol))
-        throw fail(400, "Use an HTTP or HTTPS project link.");
+    let update;
+    try {
+      update = projectUpdate(req.body, findProject(req.params.id));
+    } catch (error) {
+      throw fail(400, error.message);
     }
-    await Project.updateOne(
+    const record = await Project.findOneAndUpdate(
       { userId: req.userId, projectId: req.params.id },
-      { $set: { status, url } },
-      { upsert: true, runValidators: true },
-    );
-    res.json({ ok: true });
+      { $set: update },
+      { upsert: true, runValidators: true, new: true },
+    ).lean();
+    res.json({ ok: true, project: projectRecord(record) });
   }),
 );
 app.post(
